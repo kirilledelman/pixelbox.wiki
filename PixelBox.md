@@ -6,6 +6,21 @@ It includes base classes, a sprite and scene editor, and some examples.
 
 PixelBox was originally developed to create [Santa Drop game for iOS](https://itunes.apple.com/us/app/santa-drop-free/id948393987), and then expanded with extra tools and released as open source.
 
+## Links
+
+* Getting started
+* Examples
+* Scene editor
+* Sprite editor
+* PixelBox reference
+* PixelBoxScene reference
+* PixelBoxAssets reference
+* PixelBoxRenderer reference
+
+# Overview
+
+PixelBox provides four classes that are meant to be used together. Check out examples to get started.
+
 ## PixelBox sprites
 * Based on THREE.PointCloud.
 * Multiple named animations, that can be played or looped at variable speed, forward or backward.
