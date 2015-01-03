@@ -10,7 +10,7 @@ PixelBox is my contribution back to three.js community, and I hope others will b
 
 `THREE.PixelBox` is a class that represents a voxel sprite. PixelBox sprites are children of `THREE.PixelBoxScene`, which is managed by `THREE.PixelBoxRenderer`.
 
-PixelBoxScenes are populated with scene definitions (*.scene* files) that are created using supplied Scene Editor (also written in Javascript, open source). Scene definitions describe scene structure, lighting, and initial state of all objects in the scene. Each scene definition is intended to be a "level" in a game. Scene definition can have embedded PixelBox sprite assets (*.b64* files), which define the look and animations of the sprite and can be used to construct PixelBox instances on the fly. Sprite assets themselves are also edited inside Scene Editor / Sprite Editor. Sprites assets can be loaded separately from scene definitions, if they have to persist between "levels".
+PixelBoxScenes are populated with scene definitions (*.scene* files) that are created using supplied [Scene Editor](Scene-Editor) (also written in Javascript, open source). Scene definitions describe scene structure, lighting, and initial state of all objects in the scene. Each scene definition is intended to be a "level" in a game. Scene definition can have embedded PixelBox sprite assets (*.b64* files), which define the look and animations of the sprite and can be used to construct PixelBox instances on the fly. Sprite assets themselves are edited inside [Sprite Editor](Sprite-Editor). Sprites assets can be loaded separately from scene definitions, if they have to persist between "levels".
 
 Scene definitions and sprite assets can be preloaded using `THREE.PixelBoxAssets` class.
 
@@ -21,7 +21,6 @@ The simplest way to get started is to start modifying one of the examples suppli
 Download the source and add `js/lib` folder to your project. PixelBox uses several third party libraries, which are required for it to function. In the future updates some of these dependencies may be removed. At this time, the following includes are required:
 
     <script src="js/lib/three.js"></script>
-    <script src="js/lib/stats.min.js"></script>
 		
     <script src="js/lib/jquery-2.1.1.min.js"></script>
     <script src="js/lib/lz-string.js"></script>
@@ -43,7 +42,7 @@ In your page initialization code (inside `$(document).ready(function(){ ... });`
 
 Typically, you will want to load one or more PixelBox scenes, PixelBox sprites, images to be used as textures, or other JSON files as part of the initialization process.
 
-PixelBoxAssets class instance `assets`, which is created with the inclusion of its source file, has a method `loadAssets` that does just that, before calling supplied `done` method.
+PixelBoxAssets class instance `assets`, which is created with the inclusion of its source file, has a method `loadAssets` that does just that, before calling supplied `done` function.
 
 All loaded assets get cached and are accessible via `assets.cache.get(assetName)`, where `assetName` is scene name, or asset name e.g. `get('example1')`. For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `get('images/potato.jpg')`.
 
