@@ -39,7 +39,7 @@ Typically, you will want to load one or more PixelBox scenes, PixelBox sprites, 
 
 PixelBoxAssets class instance `assets`, which is created with the inclusion of its source file, has a method `loadAssets` that does just that, before calling supplied `done` method.
 
-All loaded assets get cached and are accessible via `assets.cache.get(assetName)`, where `assetName` is scene name, or asset name (e.g `get('example1')`). For JSON and textures the URLs supplied to `loadAssets` are used as keys (e.g. `get('images/potato.jpg')`).
+All loaded assets get cached and are accessible via `assets.cache.get(assetName)`, where `assetName` is scene name, or asset name e.g. `get('example1')`. For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `get('images/potato.jpg')`.
 
 	assets.loadAssets( { 
 		scenes: [ 'assets/example1.scene' ], // paths to scenes to load  (optional)
@@ -71,12 +71,44 @@ All loaded assets get cached and are accessible via `assets.cache.get(assetName)
 	
 	});// end assets.loadAssets
 
-In the above example we have `assets.loadAssets` load *assets/example1.scene* file, then call `done` function supplied as parameter. Inside it, we make an instance of **PixelBoxScene** class and populate it with the scene definition we just loaded, then tell `renderer` to set this scene as current.
+In the above example we have `assets.loadAssets` load *assets/example1.scene* file, then call `done` function supplied as parameter. Inside it, we make an instance of **THREE.PixelBoxScene** class and populate it with the scene definition we just loaded, then tell `renderer` to set this scene as current.
 
-This is fine for starters, but typically you'll want to create your own PixelBoxScene subclass and instantiate that. Doing so will help you encapsulate game logic into the scene subclass, instead of the outer page code.
+This is fine for starters, but typically you'll want to create your own **THREE.PixelBoxScene** subclass and instantiate that subclass instead. Doing so will help you encapsulate game logic into the scene subclass, instead of the outer page code.
 
+Here's an example of **ExampleScene** subclassing **THREE.PixelBoxScene** 
 
+	function ExampleScene(){
+	
+	 	// call superclass constructor
+	 	
+		THREE.PixelBoxScene.call( this );
+		
+		// populate this scene with the definition
+		
+		this.populateWith( assets.cache.get('example1') );
+		
+	}
+	
+	// ExampleScene subclasses THREE.PixelBoxScene
+	
+	ExampleScene.prototype = Object.create(THREE.PixelBoxScene.prototype);
+	ExampleScene.prototype.constructor = ExampleScene;
 
+And then make this change in `done` callback of `assets.loadAssets`
+
+	done: function(){
+	
+		// instantiate a scene
+			
+		var scene = new ExampleScene();
+			
+		// set it as current for renderer
+		
+		renderer.setScene( scene );
+			
+	}// end done
+
+Check out examples [1](https://github.com/kirilledelman/pixelbox/blob/master/example1.html), [2](https://github.com/kirilledelman/pixelbox/blob/master/example2.html), [3](https://github.com/kirilledelman/pixelbox/blob/master/example3.html), [4](https://github.com/kirilledelman/pixelbox/blob/master/example4.html), [5](https://github.com/kirilledelman/pixelbox/blob/master/example5.html), [6](https://github.com/kirilledelman/pixelbox/blob/master/example6.html) for source code.
 
 ## More information
 
