@@ -22,7 +22,7 @@ Download the source and add `js/lib` folder to your project. PixelBox uses sever
 
 ### Important note
 
-**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](a). 
+**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-modification). 
 
 
 
