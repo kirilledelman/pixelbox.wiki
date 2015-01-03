@@ -6,9 +6,17 @@ PixelBox is my contribution back to three.js community, and I hope others will b
 
 **three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-modification). 
 
+## Structure
+
+`THREE.PixelBox` is a class that represents a voxel sprite. PixelBox sprites are children of `THREE.PixelBoxScene`, which is managed by `THREE.PixelBoxRenderer`.
+
+PixelBoxScenes are populated with scene definitions (*.scene* files) that are created using supplied Scene Editor (also written in Javascript, open source). Scene definitions describe scene structure, lighting, and initial state of all objects in the scene. Each scene definition is intended to be a "level" in a game. Scene definition can have embedded PixelBox sprite assets (*.b64* files), which define the look and animations of the sprite and can be used to construct PixelBox instances on the fly. Sprite assets themselves are also edited inside Scene Editor / Sprite Editor. Sprites assets can be loaded separately from scene definitions, if they have to persist between "levels".
+
+Scene definitions and sprite assets can be preloaded using `THREE.PixelBoxAssets` class.
+
 ## Getting started
 
-The simplest way to get started is to start modifying one of the examples supplied with this project. If you wish to start from scratch, continue below.
+The simplest way to get started is to start modifying one of the examples supplied with this project: [1](https://github.com/kirilledelman/pixelbox/blob/master/example1.html), [2](https://github.com/kirilledelman/pixelbox/blob/master/example2.html), [3](https://github.com/kirilledelman/pixelbox/blob/master/example3.html), [4](https://github.com/kirilledelman/pixelbox/blob/master/example4.html), [5](https://github.com/kirilledelman/pixelbox/blob/master/example5.html), [6](https://github.com/kirilledelman/pixelbox/blob/master/example6.html). If you wish to start from scratch, continue below.
 
 Download the source and add `js/lib` folder to your project. PixelBox uses several third party libraries, which are required for it to function. In the future updates some of these dependencies may be removed. At this time, the following includes are required:
 
@@ -106,13 +114,11 @@ And then make this change in `done` callback of `assets.loadAssets`
 			
 	}// end done
 
-Check out examples [1](https://github.com/kirilledelman/pixelbox/blob/master/example1.html), [2](https://github.com/kirilledelman/pixelbox/blob/master/example2.html), [3](https://github.com/kirilledelman/pixelbox/blob/master/example3.html), [4](https://github.com/kirilledelman/pixelbox/blob/master/example4.html), [5](https://github.com/kirilledelman/pixelbox/blob/master/example5.html), [6](https://github.com/kirilledelman/pixelbox/blob/master/example6.html) for source code.
-
 ## More information
 
 * PixelBox reference
 * PixelBoxScene reference
 * PixelBoxAssets reference
 * PixelBoxRenderer reference
-* Scene editor
-* Sprite editor
+* [Scene Editor](Scene-Editor)
+* [Sprite Editor](Sprite-Editor)
