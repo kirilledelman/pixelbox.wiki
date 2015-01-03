@@ -2,10 +2,6 @@
 
 PixelBox is an extension for [three.js](http://threejs.org), for rendering voxel sprites.
 
-It includes base classes, a sprite and scene editor, and some examples.
-
-PixelBox was originally developed to create [Santa Drop game for iOS](https://itunes.apple.com/us/app/santa-drop-free/id948393987), and then expanded with extra tools and released as open source.
-
 ## More information
 
 * PixelBox reference
@@ -33,26 +29,25 @@ Download the source and add `js/lib` folder to your project. PixelBox uses sever
 
 ### Important note
 
-**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or, if your version of **three.js** is different, you can make the following change to make it work with PixelBox:
+**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or if your version of **three.js** is different, you can make the following change to make it work with PixelBox:
 
 In `renderBufferDirect` function add an if/else case for PixelBox rendering:
 			
-				/* begin PixelBox */ 
-				
-				else if ( object instanceof THREE.PixelBox ) {
-	
-					if ( updateBuffers ) {
-		
-						setupVertexAttributes( material, program, geometry, 0 );
-		
-					}
-		
-					var position = geometry.attributes.position;
-		
-					_gl.drawArrays( _gl.POINTS, object.vertexBufferStart, object.vertexBufferLength);
-					_this.info.render.points += object.vertexBufferLength;
-					
-					_this.info.render.calls ++;			
-		
-				} /* end PixelBox */
+	/* begin PixelBox */ 
+	else if ( object instanceof THREE.PixelBox ) {
 
+		if ( updateBuffers ) {
+			
+			setupVertexAttributes( material, program, geometry, 0 );
+		
+		}
+		
+		var position = geometry.attributes.position;
+		_gl.drawArrays( _gl.POINTS, object.vertexBufferStart, object.vertexBufferLength);
+		_this.info.render.points += object.vertexBufferLength;
+					
+		_this.info.render.calls ++;			
+	
+	} /* end PixelBox */
+
+This code is very similar to THREE.PointCloud drawing code, but adds offsets for WebGL point drawing call.
