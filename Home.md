@@ -1,5 +1,3 @@
-# PixelBox
-
 PixelBox is an extension for [three.js](http://threejs.org), for rendering voxel sprites.
 
 ## More information
