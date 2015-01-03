@@ -115,9 +115,9 @@ And then make this change in `done` callback of `assets.loadAssets`
 
 ## More information
 
-* PixelBox reference
-* PixelBoxScene reference
-* PixelBoxAssets reference
-* PixelBoxRenderer reference
+* [PixelBox Reference](PixelBox-Reference)
+* [PixelBoxScene Reference](PixelBoxScene-Reference)
+* [PixelBoxAssets Reference](PixelBoxAssets Reference)
+* [PixelBoxRenderer Reference](PixelBoxRenderer Reference)
 * [Scene Editor](Scene-Editor)
 * [Sprite Editor](Sprite-Editor)
