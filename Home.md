@@ -4,6 +4,10 @@ PixelBox is my contribution back to three.js community, and I hope others will b
 
 If you make something interesting using PixelBox, please let me know - I'd be delighted to hear about it.
 
+### Important note
+
+**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-modification). 
+
 ## Getting started
 
 Download the source and add `js/lib` folder to your project. PixelBox uses several third party libraries, which are required for it to function. In the future updates some of these dependencies may be removed. At this time, the following includes are required:
@@ -20,9 +24,7 @@ Download the source and add `js/lib` folder to your project. PixelBox uses sever
     <script src="js/lib/assets.js"></script>
     <script src="js/lib/scene.js"></script>
 
-### Important note
 
-**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-modification). 
 
 
 
