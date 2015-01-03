@@ -51,3 +51,4 @@ In `renderBufferDirect` function add an if/else case for PixelBox rendering:
 	} /* end PixelBox */
 
 This code is very similar to THREE.PointCloud drawing code, but adds offsets for WebGL point drawing call.
+
