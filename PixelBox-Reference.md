@@ -102,7 +102,29 @@ Animation definition object has the following properties:
 
 To create a particle effect (like snow or rain), pass the following to the constructor:
 
-`{ frames: null, width: (Number), height: (Number), depth: (Number) }` to generate an empty PixelSprite with width * height * depth particles reserved. You will then want to call `.addFrameAt(0)`, and set `.frame = 0` on that instance. After that, PixelBox instance is ready to have its particles manipulated directly.
+`{ frames: null, width: (Number), height: (Number), depth: (Number) }` to generate an empty PixelSprite with width * height * depth particles reserved. You will then want to call `.addFrameAt(0)`, and set `.frame = 0` on that instance. After that, PixelBox instance is ready to have its particles manipulated directly using the following method:
+
+`updateFrameWithCallback( callBackFunction [, extraParam ] )` - update voxel particles using a callback function.
+
+* `callBackFunction (particleObject [, extraParam]) ` - (Function) callback function to invoke for each voxel.
+
+* `extraParam` - (*) (optional) extra parameter to pass into callBackFunction.
+
+Callback function will be invoked for each voxel particle. To alter the particle, change field values of `particleObject`:
+
+* `.i` - (Number) - particle index.
+
+* `.p` - (THREE.Vector3) - particle position.
+
+* `.n` - (THREE.Vector3) - particle normal.
+
+* `.c` - (THREE.Color) - particle color.
+
+* `.a` - (Number) - particle opacity.
+
+* `.b` - (Number) - particle brightness.
+
+* `.o` - (Number) - particle occlusion parameter (affects ambient lighting).
 
 ## Events
 
