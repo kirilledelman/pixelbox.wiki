@@ -126,7 +126,11 @@ Callback function will be invoked for each voxel particle. To alter the particle
 
 ## Events
 
-To add event listeners to a PixelBox instance, call `addEventListener( eventType, eventListenerFunc )`. PixelBox - specific events are:
+To add event listeners to a PixelBox instance, call 
+
+`addEventListener( eventType, eventListenerFunction )`
+
+PixelBox - specific events are:
 
 `"frame"` - dispatched whenever time `.frame` is changed.
 
