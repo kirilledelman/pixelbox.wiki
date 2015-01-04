@@ -93,7 +93,7 @@ Tween light's intensity:
 
 ---
 
-`recursiveRemoveChildren( omit )` - removes all children of this object, and calls `recursiveRemoveChildren( omit )` on all the removed children. Also, breaks name references. This function is used by `THREE.PixelBoxScene` for object recycling. Does not remove anchor objects from `THREE.PixelBox` instances.
+`recursiveRemoveChildren( omit )` - removes all descendants of this object recursively. Also, breaks name references. This function is used by `THREE.PixelBoxScene` for object recycling. Does not remove anchor objects from `THREE.PixelBox` instances.
 
 * Returns a flat array of all removed children.
 
