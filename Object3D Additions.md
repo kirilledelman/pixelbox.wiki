@@ -89,7 +89,7 @@ Tween light's intensity:
 
 ---
 
-`parentInstance()` - if the object is a descendant of an instance of PixelBoxScene template (in other words, was created using `THREE.PixelBoxScene.prototype.instantiate()`, the function will return the parent instance.
+`parentInstance()` - if the object is a descendant of an instance of PixelBoxScene template (in other words, was created using `THREE.PixelBoxScene.prototype.instantiate()` ), the function will return the parent instance.
 
 ---
 
