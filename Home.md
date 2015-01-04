@@ -1,6 +1,6 @@
 # PixelBox
 
-First, I'd like to extend my thanks to mrdoob and all other contributors to [three.js](http://threejs.org) for making WebGL accessible to non-wizards.
+First, I'd like to extend my thanks to **mrdoob** and all other contributors to [three.js](http://threejs.org) for making WebGL accessible to non-wizards.
 
 PixelBox is my contribution back to three.js community, and I hope others will build upon my work. If you make something interesting using PixelBox, please let me know - I'd be delighted to hear about it.
 
@@ -121,7 +121,8 @@ And then make this change in `done` callback of `assets.loadAssets`
 
 * [PixelBox Reference](PixelBox-Reference)
 * [PixelBoxScene Reference](PixelBoxScene-Reference)
-* [PixelBoxAssets Reference](PixelBoxAssets Reference)
-* [PixelBoxRenderer Reference](PixelBoxRenderer Reference)
+* [PixelBoxAssets Reference](PixelBoxAssets-Reference)
+* [PixelBoxRenderer Reference](PixelBoxRenderer-Reference)
+* [Object3D Additions](Object3D-Additions)
 * [Scene Editor](Scene-Editor)
 * [Sprite Editor](Sprite-Editor)
