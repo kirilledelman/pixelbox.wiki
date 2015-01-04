@@ -22,13 +22,25 @@ parameters:
 
 * `.currentAnimation` - (Object) currently played animation.
 
-* `.animSpeed` - (Number) animation speed multiplier. Value of 1.0 means the animation will be played at its intrinsic FPS speed. Negative values will make animation play backwards.
+* `.animSpeed` - (Number) animation speed multiplier. Value of 1.0 means the animation will be played at its intrinsic FPS speed. Negative values will cause the animation to play backwards.
 
 * `.alpha` - (Number) sprite opacity value.
 
 * `.tint` - (THREE.Color) sprite tint. Each sprite voxel color is multiplied by this color. Default is white.
 
 * `.addColor` - (THREE.Color) sprite added color. Each sprite voxel color gets this color added to it. Default is black.
+
+* `.occlusion` - (Number) the amount of occlusion effect baked into the sprite to show. Default is 1.0.
+
+* `.pointSize` - (Number) relative voxel point size. The actual point size is also affected by the object scale.
+
+* `.stipple` - (Integer) odd/even stipple effect. Valid values are 0 - no stipple, 1 - odd/even stipple and 2 - even/odd stipple. Two intersecting objects with different stipple values will appear solid in the intersection.
+
+* `.cullBack` - (Boolean) Skip drawing voxels that are facing away from the camera. Default is true.
+
+* `.fasterRaycast` - (Boolean) True will cause `.raycast` method to return only the first matching point in the point cloud for improved performance. Default is true.
+
+
 
 
 ## Methods
