@@ -27,3 +27,7 @@ Global instance stored in the variable `window.assets` is auto-created by includ
 Loaded assets are accessible via `assets.cache.get(name)`, where `name` is scene name, or asset name e.g. `get('example1')`.
 
 For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `assets.cache.get('images/potato.jpg')`
+
+---
+
+`unload()` - unloads / disposes of all loaded assets and textures.
