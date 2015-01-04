@@ -20,4 +20,21 @@ There's no public constructor for this class because its global instance is auto
 
 * `.webgl` - ([THREE.WebGLRenderer](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer)) reference to THREE.WebGLRenderer instance.
 
+* `.scale` - (Number) canvas scaling factor. Read-only.
+
+* `.currentScene` - (THREE.PixelBoxScene) current scene being rendered. Read-only. Use `setScene()` method to change.
+
+* `.paused` - (Boolean) indicates whether rendering has been paused. Read-only. Use `pause()` method to change.
+
 ## Methods
+
+`setScene( newScene [, transType [, duration]])` - changes currently displayed scene.
+			
+* `newScene` - (THREE.PixelBoxScene) new scene to make current
+			
+* `transType` - (*) (optional) transition type. Omit this parameter for instant scene switch. Specify (THREE.Texture) texture for image transition. Specify (BOOL) true for blend transition.
+							
+* `duration` - (Number) (optional) duration of the transition - default is 1 second.
+
+---
+
