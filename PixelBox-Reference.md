@@ -46,9 +46,57 @@ parameters:
 
 * `animName` - (String) animation name.
 
-* `fromCurrentFrame` - (Boolean) true to play the animation from current position.
+* `fromCurrentFrame` - (Boolean) (optional) true to play the animation from current position.
 
-This function dispatches `"anim-start"` event when it's called, and `"anim-finish"` event when animation finishes playing.
+This function dispatches `"anim-start"` event when it's called, and `"anim-finish"` event when the animation finishes playing.
+
+---
+
+`loopAnim(animName [, numLoops [, fromCurrentFrame ] ] )` - plays animation multiple times.
+
+* `animName` - (String) animation name.
+
+* `numLoops` - (Number | Infinity) (optional) number of times the loop should be repeated. Value of 1 will play the animation once, 2 twice etc. Pass `Infinity` constant to loop the animation forever. Default is Infinity.
+
+* `fromCurrentFrame` - (Boolean) (optional) true to play the animation from current position.
+
+This function dispatches `"anim-start"` event when it's called, `"anim-loop"` each time it loops, and `"anim-finish"` event when the animation finishes playing.
+
+---
+
+`gotoAndStop( animName, positionWithinAnimation )` - seeks a position within animation.
+
+* `animName` - (String) animation name.
+
+* `positionWithinAnimation` - (Number) position within animation. Pass a frame number to go the a specific frame, or pass a fractional value between 0.0 and < 1.0 to set position based on animation length. For example, 0.5 is animation's midpoint, and 0.999 is animation's last frame.
+
+This function dispatches `"anim-stop"` event if there was an animation playing prior to the call.
+
+---
+
+`stopAnim()` - stops currently running animation.
+
+This function dispatches `"anim-stop"` event if there was an animation playing.
+
+---
+
+`animNamed( animName )` - returns animation definition object or null if animation with this name doesn't exist.
+
+* `animName` - (String) animation name.
+
+Animation definition object has the following properties:
+
+* `.name` - (String) animation name.
+* `.fps` - (Number) frames per second - animation intrinsic speed.
+* `.start` - (Number) animation first frame.
+* `.length`- (Number) number of frames in the animation.
+* `.meta` - (String) metadata field in this animation.
+
+---
+
+`dispose( [ unloadAsset ] )` - disposes of this PixelBox instance, preparing it to be garbage-collected.
+
+* `unloadAsset` - (Boolean) (optional) - true to also unload the asset used to create this instance.
 
 ## Particle effect
 
