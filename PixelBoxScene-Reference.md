@@ -12,7 +12,7 @@ Constructor takes no arguments.
 
 ## Properties
 
-* `.camera` - (THREE.Camera) current camera used for rendering this scene.
+* `.camera` - (THREE.PerspectiveCamera or THREE.OrthographicCamera) current camera used for rendering this scene.
 
 * `.useComposer` - (Boolean) when subclassing, set this value to true before calling superclass constructor to use THREE.EffectComposer rendering pipeline. See [Example 2 / ExampleScene2 ](https://github.com/kirilledelman/pixelbox/blob/master/example2.html) for source. Using composer lets you easily add rendering passes. Default is false.
 
@@ -34,7 +34,37 @@ Constructor takes no arguments.
 
 Calling this method will add the objects defined in `sceneDef` (loaded from *.scene* file) to this scene.
 
-As objects are constructed, their names will be used to add property references. For example if in the Scene Editor the scene has a child PixelBox sprite with name **"potato"**, this scene will have a new property `this['potato']` or `this.potato` referencing created object.
+As objects are constructed, their names will be used to add property references. For example if in the Scene Editor the scene has a child PixelBox sprite with name **"potato"**, this scene will have a new property `this['potato']` or `this.potato` referencing created object. Child objects will attempt to create references to themselves in their parents (if that property doesn't already exist).
 
+If the scene definition contains embedded PixelBox assets, they will be added to `assets.cache`.
 
+If the scene contains templates, these will become available to use with `instantiate()` function after the call.
 
+---
+
+`instantiate( templateName, options )` - instantiate an object as defined in scene template. This includes all object hierarchy. Returned object can be added to scene or other objects.
+
+* `templateName` - (String) name of the template from scene definition.
+* `options` - (Object) (optional) object to pass to populateObject function.
+
+---
+
+`populateObject( object, layers [, options])` - populates object from layers definition. This function is used by scene's `populateWith()` and `instantiate()` to create objects from scene definition.
+	
+* Function returns an array of all objects created (including hierarchy).
+	
+* `object` - (Object3D) parent to add generated objects to or `null`.
+
+* `layers` - (Array) definitions of child objects to add. 
+
+* `options` - (Object) (optional) object creation options.
+
+Options objects can be used to modify the behavior or `populateObject`. Valid fields for `options` parameter are:
+		
+* `.makeObject( objDef )` - (Function) (optional callback) called **before** every object is created, or upcycled. Return an Object3D to override creating default object with your own. Return `null` to let object be created normally (default behavior). Return -1 to skip creating this object altogether.
+
+* `.initObject( obj3d, objDef ) - (Function) (optional callback) called **after** an object has been created and initialized with the definition. You can do additional initialization for the object in this callback.
+			
+* `.noNameReferences` - (Boolean) true to skip creating object[name] references in parent.
+
+* `.skipProps` - (Boolean) skip creating custom properties on objects (custom properties can be added to objects in Scene Editor). 
