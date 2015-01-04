@@ -8,11 +8,13 @@ Tweening is animating of an object's property over time. Tweens are implemented 
 
 The following methods provide a simple generic way to tween object properties.
 
+---
+
 `tween( tweenObject )` - start a tween.
 
 * Returns `tweenObject`.
 
-Parameter `tweenObject` is a Object with the following properties.
+Parameter `tweenObject` is an Object with the following properties.
 
 * `.target` - (Object) (optional) target of the tween. Defaults to the object being tweened. If you pass an instance of `THREE.Vector3`, or `THREE.Euler`, or `THREE.Color` as `target`, the passed parameter will be tweened as a whole.
 
@@ -25,6 +27,8 @@ Parameter `tweenObject` is a Object with the following properties.
 * `.duration` - (Number) duration of the tween in seconds.
 
 * `.fps` - (Number) (optional) override object's `.tweenFps` property for this tween.
+
+* `.easing` - (Function) (optional) an easing function to use. Some simple easing functions are already available: `Math.easeInOutSine`, `Math.easeInSine`, `Math.easeOutSine`, and `Math.linearTween` (default if not specified). If specifying a custom function, the format is `function (t, b, c, d){...}`, where t = current time, b = start value, c = change in value, d = duration. See http://gizma.com/easing for more examples.
 
 * `.done( tweenObj )` - (Function) (optional) callback to invoke upon tween's completion.
 
@@ -45,6 +49,33 @@ Parameter `tweenObject` is a Object with the following properties.
 * `snapToFinish` - (Boolean) (optional) snap the tweened properties to their final values. Default is false.
 
 * `callDone` - (Boolean) (optional) call `.done` callback functions after tweens were stopped. Default is false.
+
+### Examples
+
+Tween object's position to a specific value:
+
+	var potato = new THREE.Object3D();
+	
+	potato.tween({ 	
+				target: potato.position,
+				to: new THREE.Vector3(100, 0, 0),
+				duration: 5,
+				done: function( tweenObj ){
+					console.log("Potato arrived to its destination.");
+				}
+		     });
+
+Tween light's intensity:
+
+	var pointLight = new THREE.PointLight(0xffffff, 100);
+
+	pointLight.tween({
+				prop: "intensity",
+				from: 0,
+				to: 5,
+				easing: Math.easeOutSine
+			}
+		});
 
 
 
