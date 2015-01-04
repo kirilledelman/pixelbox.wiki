@@ -24,7 +24,7 @@ Constructor takes no arguments.
 
 * `.updateMaterials` - (Boolean) set this to true to refresh / recompile all shaders in the scene next frame. Use this if you manually add THREE.Lights to scene. You don't need to do that if you use `populateObject()` or `instantiate()` methods.
 
-# Methods
+## Methods
 
 `populateWith(sceneDef [, options])` - populate scene with scene definition object
 	
