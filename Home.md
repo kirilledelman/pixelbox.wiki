@@ -4,7 +4,7 @@ PixelBox is my contribution back to three.js community, and I hope others will b
 
 ### Important note
 
-**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-modification). 
+**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-Modification). 
 
 ## Structure
 
