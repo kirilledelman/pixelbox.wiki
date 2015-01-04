@@ -36,5 +36,13 @@ There's no public constructor for this class because its global instance is auto
 							
 * `duration` - (Number) (optional) duration of the transition - default is 1 second.
 
+See [PixelBoxScene Reference](PixelBoxScene-Reference) for information of callbacks that occur during scene transitions.
+
 ---
+
+`pause ( paused )` - pauses or resumes rendering.
+
+* `paused` - (Boolean) true to pause, false to resume.
+
+Calling this method also pauses all animations and tweens in all running scenes.
 
