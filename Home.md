@@ -78,6 +78,8 @@ All loaded assets get cached and are accessible via `assets.cache.get(assetName)
 
 In the above example we have `assets.loadAssets` load *assets/example1.scene* file, then call `done` function supplied as parameter. Inside it, we make an instance of **THREE.PixelBoxScene** class and populate it with the scene definition we just loaded, then tell `renderer` to set this scene as current.
 
+### Subclassing
+
 This is fine for starters, but typically you'll want to create your own **THREE.PixelBoxScene** subclass and instantiate that subclass instead. Doing so will help you encapsulate game logic into the scene subclass, instead of the outer page code.
 
 Here's an example of **ExampleScene** subclassing **THREE.PixelBoxScene** 
