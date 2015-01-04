@@ -63,7 +63,7 @@ Options objects can be used to modify the behavior or `populateObject`. Valid fi
 		
 * `.makeObject( objDef )` - (Function) (optional callback) called **before** every object is created, or upcycled. Return an Object3D to override creating default object with your own. Return `null` to let object be created normally (default behavior). Return -1 to skip creating this object altogether.
 
-* `.initObject( obj3d, objDef ) - (Function) (optional callback) called **after** an object has been created and initialized with the definition. You can do additional initialization for the object in this callback.
+* `.initObject( obj3d, objDef )` - (Function) (optional callback) called **after** an object has been created and initialized with the definition. You can do additional initialization for the object in this callback.
 			
 * `.noNameReferences` - (Boolean) true to skip creating object[name] references in parent.
 
