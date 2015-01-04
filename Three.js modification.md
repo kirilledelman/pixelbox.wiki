@@ -1,4 +1,4 @@
-# Three.js modification
+# Three.js Modification
 
 **three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or if your version of **three.js** is different, you can make the following change to make it work with PixelBox:
 
