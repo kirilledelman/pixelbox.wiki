@@ -1,1 +1,1 @@
-# PixelBoxRenderer
+# THREE.PixelBoxRenderer
