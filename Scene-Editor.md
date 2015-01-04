@@ -12,3 +12,14 @@ Drag *PixelBox Editor.crx* supplied with the project to this window. Chrome will
 
 ![Scene Editor screenshot](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-1.png)
 
+## Scene Panel
+
+## Assets Panel
+
+## Properties Panel
+
+## File
+
+## Edit
+
+## View
