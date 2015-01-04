@@ -1,6 +1,6 @@
 # Object3D Additions
 
-The following are extras added to all descendants of `THREE.Object3D` for convenience.
+Following are extras added to all descendants of `THREE.Object3D` for convenience.
 
 ## Tweening
 
@@ -77,5 +77,24 @@ Tween light's intensity:
 			}
 		});
 
+## Miscellaneous
 
+`isVisibleRecursive()` - returns true if this object and all of its ascendants are visible.
 
+---
+
+`isDescendantOf( anotherOrArray )` - returns true if this object is a descendant of the argument.
+
+* `anotherOrArray` - (Object3D or Array of Object3D) - objects to test for descendancy.
+
+---
+
+`parentInstance()` - if the object is a descendant of an instance of PixelBoxScene template (in other words, was created using `THREE.PixelBoxScene.prototype.instantiate()`, the function will return the parent instance.
+
+---
+
+`recursiveRemoveChildren( omit )` - removes all children of this object, and calls `recursiveRemoveChildren( omit )` on all the removed children. Also, breaks name references. This function is used by `THREE.PixelBoxScene` for object recycling. Does not remove anchor objects from `THREE.PixelBox` instances.
+
+* Returns a flat array of all removed children.
+
+* `omit` - (Array of Object3D) objects to skip.
