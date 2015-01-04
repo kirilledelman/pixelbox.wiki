@@ -40,10 +40,15 @@ parameters:
 
 * `.fasterRaycast` - (Boolean) True will cause `.raycast` method to return only the first matching point in the point cloud for improved performance. Default is true.
 
-
-
-
 ## Methods
+
+`playAnim(animName [, fromCurrentFrame ])` - plays animation once.
+
+* `animName` - (String) animation name.
+
+* `fromCurrentFrame` - (Boolean) true to play the animation from current position.
+
+This function dispatches `"anim-start"` event when it's called, and `"anim-finish"` event when animation finishes playing.
 
 ## Particle effect
 
