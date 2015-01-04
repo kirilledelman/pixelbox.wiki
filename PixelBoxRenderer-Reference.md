@@ -1,1 +1,23 @@
 # THREE.PixelBoxRenderer
+
+PixelBoxRenderer is a class / singleton instance that manages PixelBox scenes, and facilitates scene transitions.
+
+Global instance stored in the variable `window.renderer` is auto-created by including `js/lib/render.js` file.
+
+You must call `renderer.init()` method after document loads to begin displaying PixelBox scenes.
+
+## Constructor
+
+There's no public constructor for this class because its global instance is auto-created. The following method must be called after page load to initialize WebGLRenderer.
+
+`init ( [ scale [, stats ] ] )` - initialize WebGLRenderer.
+
+* `scale` - (Number) (optional) scale for canvas tag to generate. Use this value to increase pixellation. Value of 2.0 will cause a 200% downscale of the canvas size. Default is 1.0 (no downscale).
+
+* `stats` - (Boolean) (optional) pass true to display framerate / stats widget on the bottom of the screen.
+
+## Properties
+
+* `.webgl` - ([THREE.WebGLRenderer](http://threejs.org/docs/#Reference/Renderers/WebGLRenderer)) reference to THREE.WebGLRenderer instance.
+
+## Methods
