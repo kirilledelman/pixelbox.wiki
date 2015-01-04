@@ -126,7 +126,9 @@ Callback function will be invoked for each voxel particle. To alter the particle
 
 ## Events
 
-`"frame"` - dispatched each time `.frame` is changed.
+To add event listeners to a PixelBox instance, call `addEventListener( eventType, eventListenerFunc )`. PixelBox - specific events are:
+
+`"frame"` - dispatched whenever time `.frame` is changed.
 
 `"anchor-meta"` - dispatched whenever anchor has meta data on current frame.
 
