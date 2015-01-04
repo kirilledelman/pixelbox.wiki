@@ -42,7 +42,7 @@ If the scene contains templates, these will become available to use with `instan
 
 ---
 
-`instantiate( templateName, options )` - instantiate an object as defined in scene template. This includes all object hierarchy. Returned object can be added to scene or other objects.
+`instantiate( templateName [, options ] )` - instantiate an object as defined in scene template. This includes all object hierarchy. Returned object can be added to scene or other objects.
 
 * `templateName` - (String) name of the template from scene definition.
 * `options` - (Object) (optional) object to pass to populateObject function.
@@ -68,3 +68,34 @@ Options objects can be used to modify the behavior or `populateObject`. Valid fi
 * `.noNameReferences` - (Boolean) true to skip creating object[name] references in parent.
 
 * `.skipProps` - (Boolean) skip creating custom properties on objects (custom properties can be added to objects in Scene Editor). 
+
+---
+
+`recycle ( objectOrArray )` - removes object(s) from parent, and recycles them.
+	
+This is the preferred method of removing objects in THREE.PixelBoxScene.
+	
+Recycling dismantles object's hierarchy and stores each object in scene's `objectPool` ordered by object type and asset name.
+	
+Recycled objects can later be upcycled (retrieved from the pool) by object type (and reinitialized).
+	
+Only objects of the following types will be stored in the pool after removal from their parent:
+`THREE.PixelBox`, `THREE.DirectionalLight`, `THREE.HemisphereLight`, `THREE.PointLight`, `THREE.SpotLight`, `THREE.Mesh`, `THREE.PerspectiveCamera`, `THREE.OrthographicCamera`, `THREE.Object3D` (if it was created by populateObject / has `.isContainer == true`).
+
+* `objectOrArray` - (Object3D or Array of Object3D) - objects to recycle.
+
+---
+
+`upcycle( objectType )` - retrieves an object of objType from objectPool. This function is used by `populateObject` to reuse previously recycled objects.
+
+* Returns a recycled object, or `null` if none are available for upcycling.
+
+* `objectType` - (String) type of object to return. Valid values are one of the following: `"PixelBox"`, `"DirectionalLight"`, `"HemisphereLight"`, `"PointLight"`, `"SpotLight"`, `"Mesh"`, `"PerspectiveCamera"`, `"OrthographicCamera"`, `"Object3D"`.
+
+---
+
+`dispose( unloadAssets )` - prepares the scene for garbage collection, by disposing of all its children.
+
+* `unloadAssets` - (Boolean) unload / dispose of all PixelBox sprite assets that were embedded in sceneDef. This does **not** dispose of assets loaded separately from the scene, using `assets.loadAssets()`.
+
+---
