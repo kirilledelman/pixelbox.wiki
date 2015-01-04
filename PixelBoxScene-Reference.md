@@ -44,6 +44,7 @@ If the scene contains templates, these will become available to use with `instan
 
 `instantiate( templateName [, options ] )` - instantiate an object as defined in scene template. This includes all object hierarchy. Returned object can be added to scene or other objects.
 
+* Function returns created object.
 * `templateName` - (String) name of the template from scene definition.
 * `options` - (Object) (optional) object to pass to populateObject function.
 
@@ -51,7 +52,7 @@ If the scene contains templates, these will become available to use with `instan
 
 `populateObject( object, layers [, options])` - populates object from layers definition. This function is used by scene's `populateWith()` and `instantiate()` to create objects from scene definition.
 	
-* Function returns an array of all objects created (including hierarchy).
+* Function returns a flat array of all objects created (including hierarchy).
 	
 * `object` - (Object3D) parent to add generated objects to or `null`.
 
