@@ -98,4 +98,19 @@ Only objects of the following types will be stored in the pool after removal fro
 
 * `unloadAssets` - (Boolean) unload / dispose of all PixelBox sprite assets that were embedded in sceneDef. This does **not** dispose of assets loaded separately from the scene, using `assets.loadAssets()`.
 
----
+## Callbacks
+
+The following callbacks are invoked by global THREE.PixelBoxRenderer instance `renderer`.
+
+Override these functions to handle the callbacks. All are optional.
+
+`.tick( deltaTime )` - (Function) called each frame. Use this function to perform game logic. `deltaTime` is time passed since last update in seconds.
+
+`.onWillAdd()` - (Function) called when this scene is about to become current / scene transition is about to start.
+
+`.onAdded()` - (Function) called when scene has become current / scene transition finished.
+
+`.onWillRemove()` - (Function) called when this scene is about to be removed / scene transition is about to start.
+
+`.onRemoved()` - (Function) called when this scene has been removed / scene transition finished.
+
