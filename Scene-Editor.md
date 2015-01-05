@@ -104,15 +104,40 @@ Note that if your Directional or Spot Light is child of a template, the target m
 
 ### Custom Properties
 
-Any object can have extra properties added. These properties will become Javascript properties when the scene is populated with `populateWith` method of `THREE.PixelBoxScene`.
+Custom properties will become Javascript properties when the scene is populated with `populateWith` method of `THREE.PixelBoxScene`.
 
-A property can be a generic "JSON" type, or an reference to an object in the scene with "Object3D" type.
+A property can be a generic _"JSON"_ type, or an reference to an object in the scene with _"Object3D"_ type.
 
-"JSON" means that the editor will attempt to JSON-encode the value you enter. If you enter valid JSON, the value can be an object, or an array. Numbers are valid as entered as well. If it's unable to `JSON.parse` the value, it will become a regular string.
+_"JSON"_ means that the editor will attempt to JSON-encode the value you enter. If you enter valid JSON, the value can be an object, or an array. Numbers are valid as entered as well. If it's unable to `JSON.parse` the value, it will become a regular string.
 
-"Object3D" will let you pick an object in the scene (same as **Look At** button in **Object3D** section).
+_"Object3D"_ will let you pick an object in the scene (same as **Look At** button in **Object3D** section).
 
-## File
+## File Menu
+
+### New Scene
+
+**New Scene** will create a new scene. 
+
+### Import
+
+**Import** will display an import dialog. Import dialog expects you to drag and drop files into the window. You can only import previously saved *.scene* or *.b64* files. Importing a scene file will replace currently loaded scene for editing. Importing assets will add them to currently loaded scene. You can drag files into the Scene Editor without opening the dialog first - it will appear upon dragging the files over.
+
+### Export
+
+**Export** will open export dialog, letting you save your scene and assets.
+
+**Faster Load** option causes the output JSON file to be uncompressed, and assets will be saved in raw format, which causes them to be loaded faster, but makes for a bigger file.
+
+**LZString - compressed** option will compress the output using LZ compression algorithm in base64. The assets will be saved in string format which compresses better.
+
+**Single File** packs all assets used in the scene into the *.scene* file. This is a convenient way to keep all things in one place.
+
+**Separate Assets** will pack each asset into its own file. This is useful if you're reusing assets between scenes.
+
+To save each exported file, you must click on it. The files aren't actually genera
+
+
+
 
 ## Edit
 
