@@ -23,9 +23,19 @@ Press down **Left Mouse Button** outside of white selection box and drag to rota
 
 ## Painting
 
-Painting always occurs inside the white selection box ([Selection Panel](#selection-panel)), using current color, opacity, glow and alpha settings ([Paint Panel](#paint-panel)). 
+Painting always occurs inside the white selection box ([Selection Panel](#selection-panel)), using current color, opacity, glow and alpha settings ([Paint Panel](#paint-panel)).
+
+Paint inside the white selection to add voxels to the sprite.
+
+Hold **Alt** key to subtract voxels.
+
+Hold **Shift** to replace voxels.
+
+Hold **Shift + Alt** and click on voxels to pick up the color, glow and opacity and set them as current for painting. This is the eyedropper tool.
 
 ## Paint Panel
+
+
 
 ## Selection Panel
 
