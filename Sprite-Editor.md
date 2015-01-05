@@ -2,8 +2,12 @@
 
 PixelBox Sprite Editor is designed to edit *.b64* files. These files contain PixelBox sprite assets, used to instantiate `THREE.PixelBox` class.
 
+Sprite Editor is part painting application, part animator.
+
 ### Quick Jump
 * [Installation](#installation)
+* [Navigation](#navigation)
+* [Painting](#painting)
 
 ## Installation
 
@@ -12,3 +16,28 @@ Sprite Editor is part of Scene Editor. It's invoked by **Double Clicking** on an
 Sprite Editor can [run in a browser](http://gogoat.com/pixelbox/editor/editor.html), but you may run into `localStorage` limits and potentially lose data.
 
 ![Sprite Editor](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-editor.png)
+
+## Navigation
+
+Press down **Left Mouse Button** outside of white selection box and drag to rotate. Use Right Mouse Button to pan, and Mouse Wheel to zoom. If you hold **Control** key, you can press and rotate anywhere.
+
+## Painting
+
+Painting always occurs inside the white selection box ([Selection Panel](#selection-panel)), using current color, opacity, glow and alpha settings ([Paint Panel](#paint-panel)). 
+
+## Paint Panel
+
+## Selection Panel
+
+## Anchors Panel
+
+## Frames Panel
+
+## Animations Panel
+
+## Lights Panel
+
+## Preview Panel
+
+## Menu
+
