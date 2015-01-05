@@ -14,9 +14,27 @@ Drag *PixelBox Editor.crx* supplied with the project to this window. Chrome will
 
 ## Scene Panel
 
+Scene panel lists all the objects in the scene and their hierarchy.
+
+**Click** on objects to select them, **Alt + Click** to deselect, and **Shift + Click** to select a range of objects.
+
+Drag an object onto another to reparent it. If you hold **Shift** key when the object is dropped, the object's world transform will be converted to new parent during reparenting.
+
+If an object has children, a `-/+` button to the left of the name will let you collapse / expand the tree. **Shift + Click** the collapse button to toggle collapse on all containers on the same level of the hierarchy.
+
+
+
+![Scene Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-scene.png)
+
 ## Assets Panel
 
+Assets panel
+
+![Assets Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-assets.png)
+
 ## Properties Panel
+
+![Properties Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-properties.png)
 
 ## File
 
