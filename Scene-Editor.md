@@ -179,3 +179,19 @@ Resets the 3D view camera.
 Checking **Template** box on an object makes that object and all its children part of a template. Templates don't appear in the scene, but can be instantiated in Javascript by calling `instantiate("templateName")` on `THREE.PixelBoxScene`, or by placing **Instances** of that template in the Scene Editor.
 
 **Templates** and **Instances** let you quickly create an entire object hierarchy on demand (like spawning a plasma projectile with light already attached). It can also help design and maintain more complex levels in Scene Editor, because editing a template will immediately update all of the instances.
+
+## About Anchors
+
+Anchors are special containers that can exist on PixelBox sprites. They are part of the asset from which PixelBox sprite is created.
+
+Anchors are intended to help, for example, to place a weapon in character's hand, and have that weapon move automatically as position of the hand changes with PixelBox sprite animation.
+
+Anchors are to PixelBox sprites, what bone matrices are to an animated mesh model.
+
+When you place an PixelBox sprite on the scene, anchors are generated and appear in the **Scene Panel** hierarchy under the sprite. Other objects can be attached to these anchors.
+
+Anchors' names, positions, rotations, scale, and visibility are all defined in the asset itself, and are wholly dependent on the current animation state of the sprite.
+
+Anchors can't be deleted in the **Scene Editor**, nor can they be moved, hidden, or reparented. If you wish to adjust the anchor itself, **Double Click** on the asset for that sprite in the **Asset Panel** and adjust anchor position in the [Sprite Editor](Sprite-Editor).
+
+A special (optional) anchor with name *"PIVOT"* defines the origin / rotation point of a PixelBox sprite, it will not appear in scene hierarchy. 
