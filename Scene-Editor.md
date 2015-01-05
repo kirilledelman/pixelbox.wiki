@@ -194,4 +194,4 @@ Anchors' names, positions, rotations, scale, and visibility are all defined in t
 
 Anchors can't be deleted in the **Scene Editor**, nor can they be moved, hidden, or reparented. If you wish to adjust the anchor itself, **Double Click** on the asset for that sprite in the **Asset Panel** and adjust anchor position in the [Sprite Editor](Sprite-Editor).
 
-A special (optional) anchor with name *"PIVOT"* defines the origin / rotation point of a PixelBox sprite, it will not appear in scene hierarchy. 
+A special (optional) anchor with name *"PIVOT"* defines the origin / rotation point of a PixelBox sprite, and will not appear in scene hierarchy. 
