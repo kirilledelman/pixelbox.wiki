@@ -2,7 +2,7 @@
 
 First, I'd like to extend my thanks to **[mrdoob](https://twitter.com/mrdoob)** and all other contributors to [three.js](http://threejs.org) for making WebGL accessible to non-wizards.
 
-PixelBox is my contribution back to three.js community, and I hope others will build upon my work. If you make something interesting using PixelBox, please [let me know](emailto:kirill.edelman@gmail.com) - I'd be delighted to hear about it.
+PixelBox is my contribution back to three.js community, and I hope others will build upon my work. If you make something interesting using PixelBox, please [let me know](mailto:kirill.edelman@gmail.com) - I'd be delighted to hear about it.
 
 ### Important note
 
