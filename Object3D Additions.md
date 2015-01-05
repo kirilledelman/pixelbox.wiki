@@ -98,3 +98,14 @@ Tween light's intensity:
 * Returns a flat array of all removed children.
 
 * `omit` - (Array of Object3D) objects to skip.
+
+---
+
+`nearestParentWithProperty( propName [, propVal ])` - finds closest ancestor with specified property.
+
+* Returns closest ancestor whose `propName` is not `undefined`, and is optionally equal to `propVal`.
+
+* `propName` - (String) property to find.
+
+* `propVal` - (*) (optional) if specified, ancestor's property value must be equal to this parameter.
+
