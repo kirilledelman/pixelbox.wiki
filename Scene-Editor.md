@@ -138,7 +138,7 @@ _"Object3D"_ will let you pick an object in the scene (same as **Look At** butto
 
 Click on each file to save it to disk.
 
-### File / Hold and Fetch
+### File / Hold, Fetch
 
 **Hold** stores currently loaded scene and all PixelBox assets in application cache called *localStorage*. Note that if you're running Scene Editor from the web browser, *localStorage* is limited to about 5Mb, and storing scenes may result in lost data. Running the Scene Editor as Google Chrome extension gives you unlimited space.
 
@@ -148,6 +148,16 @@ Click on each file to save it to disk.
 
 This command will clear storage, reset panel positions and any stored data in the Scene and Sprite Editors.
 
-## Edit / 
+### Edit / Copy, Cut
 
-## View
+Copies currently selected objects, along with any children they have, and used assets, to the application buffer. This buffer will survive reload, or loading a new scene.
+
+**Cut** will delete the selected object after copying.
+
+### Edit / Paste, Paste Into
+
+**Paste** will place currently copied objects into the scene. If there is an object selected, pasted objects will be pasted as siblings to selection.
+
+**Paste Into** will place currently copied objects as a children of currently selected object.
+
+### View 
