@@ -12,7 +12,7 @@ Drag *PixelBox Editor.crx* supplied with the project to this window. Chrome will
 
 ![Scene Editor screenshot](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-1.png)
 
-## Navigation
+## Navigation and Selection
 
 Drag the view with **Left Mouse Button** to rotate, use **Right Mouse Button** to pan, and **Mouse Wheel** to zoom.
 
@@ -40,7 +40,7 @@ Hold **Shift** for bigger increments during keyboard transforms.
 
 ## Scene Panel
 
-Scene panel lists all the objects in the scene and their hierarchy.
+Scene panel lists all the objects in the scene, their type, and their hierarchy.
 
 **Click** on objects in the list to select them, **Alt + Click** to deselect, and **Shift + Click** to select a range of objects.
 
