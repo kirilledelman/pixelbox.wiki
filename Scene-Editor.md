@@ -3,9 +3,14 @@
 PixelBox Scene Editor is designed to edit and output *.scene* files. These files contain scene definitions, used to construct / populate instances of `THREE.PixelBoxScene` using `populateWith` method.
 
 ### Quick Jump
-* [Installation](#Installation)
-* [Navigation and Selection](#Navigation-and-Selection)
-
+* [Installation](#installation)
+* [Navigation and Selection](#navigation-and-selection)
+* [Scene Panel](#scene-panel)
+* [Assets Panel](#assets-panel)
+* [Properties Panel](#properties-panel)
+* [Menus](#menus)
+* [About Templates and Instances](#about-templates-and-insances)
+* [About Anchors](#about-anchors)
 
 ## Installation
 
