@@ -9,7 +9,7 @@ PixelBox Scene Editor is designed to edit and output *.scene* files. These files
 * [Assets Panel](#assets-panel)
 * [Properties Panel](#properties-panel)
 * [Menus](#menus)
-* [About Templates and Instances](#about-templates-and-insances)
+* [About Templates and Instances](#about-templates-and-instances)
 * [About Anchors](#about-anchors)
 
 ## Installation
