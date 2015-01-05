@@ -12,17 +12,41 @@ Drag *PixelBox Editor.crx* supplied with the project to this window. Chrome will
 
 ![Scene Editor screenshot](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-1.png)
 
+## Navigation
+
+Drag the view with **Left Mouse Button** to rotate, use **Right Mouse Button** to pan, and **Mouse Wheel** to zoom.
+
+Click on any object in view to select it, **Shift + Click** to add to selection, and **Alt + Click** to deselect.
+
+## Transform with Mouse
+
+**Drag** a selected object in view to move selection in the plane perpendicular to the view. Hold **Shift** to constrain motion in planes aligned to the X, Y, Z axis.
+
+**Alt + Drag** a selected object to rotate it relative to the view. Hold **Shift** to constrain rotation to Y and Z axis.
+
+**Ctrl + Drag** a selected object to scale it.
+
+## Transform with Keyboard
+
+**Arrow Keys** will move selected objects along their local X, Y, Z axis.
+
+**Alt + Arrow Keys** will rotate selected objects around X, Y axis.
+
+**Ctrl + Arrow Keys** will scale selected objects uniformly.
+
+Hold **Shift** for bigger increments during keyboard transforms.
+
 ## Scene Panel
 
 Scene panel lists all the objects in the scene and their hierarchy.
 
-**Click** on objects to select them, **Alt + Click** to deselect, and **Shift + Click** to select a range of objects.
+**Click** on objects in the list to select them, **Alt + Click** to deselect, and **Shift + Click** to select a range of objects.
 
 Drag an object onto another to reparent it. If you hold **Shift** key when the object is dropped, the object's world transform will be converted to new parent during reparenting.
 
 If an object has children, a `-/+` button to the left of the name will let you collapse / expand the tree. **Shift + Click** the collapse button to toggle collapse on all containers on the same level of the hierarchy.
 
-
+**Double Click** an object to center it in view.
 
 ![Scene Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-scene.png)
 
