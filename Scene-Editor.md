@@ -122,7 +122,7 @@ _"Object3D"_ will let you pick an object in the scene (same as **Look At** butto
 
 ### File / Import
 
-**Import** will display an import dialog. Import dialog expects you to drag and drop files into the window. You can only import previously saved *.scene* or *.b64* files. Importing a scene file will replace currently loaded scene for editing. Importing assets will add them to currently loaded scene. You can drag files into the Scene Editor without opening the dialog first - it will appear upon dragging the files over.
+**Import** will display an import dialog. Import dialog expects you to **drag and drop files** into the window. You can only import previously saved *.scene* or *.b64* files. Importing a scene file will replace currently loaded scene for editing. Importing assets will add them to currently loaded scene. You can drag files into the Scene Editor without opening the dialog first - it will appear upon dragging the files over.
 
 ### File / Export
 
