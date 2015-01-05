@@ -172,3 +172,10 @@ Copies currently selected objects, along with any children they have, and used a
 
 Resets the 3D view camera.
 
+## About Templates and Instances
+
+![Templates and Instances](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-instances.png)
+
+Checking **Template** box on an object makes that object and all its children part of a template. Templates don't appear in the scene, but can be instantiated in Javascript by calling `instantiate("templateName")` on `THREE.PixelBoxScene`, or by placing **Instances** of that template in the Scene Editor.
+
+**Templates** and **Instances** let you quickly create an entire object hierarchy on demand (like spawning a plasma projectile with light already attached). It can also help design and maintain more complex levels in Scene Editor, because editing a template will immediately update all of the instances.
