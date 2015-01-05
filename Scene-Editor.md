@@ -80,6 +80,10 @@ To edit an asset in [Sprite Editor](Sprite-Editor), **Double Click** on it in **
 
 ## Properties Panel
 
+This panel lets you edit properties for selected objects.
+
+All objects have common properties, such as name, position / rotation / scale, visibility, shadow flags. Objects also have properties specific to their type. These specialized properties are displayed when only one object is selected, or all objects selected are of the same type.
+
 ![Properties Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-properties.png)
 
 ## File
