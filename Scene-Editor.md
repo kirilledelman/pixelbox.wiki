@@ -62,11 +62,11 @@ Click **Add Object** dropdown to pick a type of object to add to the scene from 
 
 Assets are blueprints for PixelBox sprites. Modifying an asset updates all the PixelBox sprites in the scene.
 
-Assets panel lists all PixelBox sprite assets in the scene, along with their use count.
+Assets panel lists all PixelBox sprite assets in the scene, along with their use count. You can click the use count to select all PixelBox sprites that use that asset.
 
 Click **Add to Scene** button to add PixelBox sprite with currently selected asset to the scene. If there's an object selected, the selected asset will be added as a sibling to selected. If you hold **Shift**, the asset will be added as a child of selected object.
 
-You can also drag an asset onto an object in **Scene Panel**, or object label in the 3d view to add PixelBox with selected asset as 
+You can also drag an asset onto an object in **Scene Panel**, or object label in the 3d view, to add PixelBox with selected asset.
 
 Click **Rename** to rename the asset. Asset names must be unique to the scene.
 
