@@ -45,6 +45,8 @@ Hold **Shift + Alt** and click on voxels to pick up the color, glow and opacity 
 
 ![Paint Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-paint.png)
 
+
+
 ## Selection Panel
 
 ![Selection Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-selection.png)
