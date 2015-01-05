@@ -35,19 +35,35 @@ Hold **Shift + Alt** and click on voxels to pick up the color, glow and opacity 
 
 ## Paint Panel
 
-
+![Paint Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-paint.png)
 
 ## Selection Panel
 
+![Selection Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-selection.png)
+
 ## Anchors Panel
 
-## Frames Panel
+![Anchors Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-anchors.png)
+
+## Timeline and Frames Panel
+
+![Timeline](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-timeline.png)
+
+![Frames Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-frames.png)
 
 ## Animations Panel
 
+![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-animations.png)
+
+
 ## Lights Panel
+
+![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-lights.png)
 
 ## Preview Panel
 
+![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-preview.png)
+
 ## Menu
 
+![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
