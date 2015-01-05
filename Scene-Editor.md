@@ -18,6 +18,8 @@ Drag the view with **Left Mouse Button** to rotate, use **Right Mouse Button** t
 
 Click on any object in view to select it, **Shift + Click** to add to selection, and **Alt + Click** to deselect.
 
+Click in empty space, or press **Escape** to deselect all objects.
+
 ## Transform with Mouse
 
 **Drag** a selected object in view to move selection in the plane perpendicular to the view. Hold **Shift** to constrain motion in planes aligned to the X, Y, Z axis.
@@ -49,6 +51,12 @@ If an object has children, a `-/+` button to the left of the name will let you c
 **Double Click** an object to center it in view.
 
 ![Scene Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-scene.png)
+
+Click **Delete** button or press **Delete** on keyboard to delete selected objects.
+
+Click **Test Scene** button to test current scene in a new window, as it would appear if loaded by `THREE.PixelBoxScene` `populateWith()` method.
+
+Click **Add Object** dropdown to pick a type of object to add to the scene from the menu. If you hold **Shift** when selecting an object, it will be added into the currently selected object, instead of next to it.
 
 ## Assets Panel
 
