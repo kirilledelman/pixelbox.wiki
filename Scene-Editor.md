@@ -10,7 +10,7 @@ Open Google Chrome, click **Window / Extensions**, or click the options button a
 
 Drag *PixelBox Editor.crx* supplied with the project to this window. Chrome will prompt you to add PixelBox Editor to extensions. After it's added, you should be able to find PixelBox Editor in [Google Apps Shortcut](https://support.google.com/chrome_webstore/answer/1054233?hl=en). The source code for the editor is in */editor* folder of this project.
 
-![Scene Editor screenshot](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-1.png)
+![Scene Editor screenshot](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-scene-editor.png)
 
 ## Navigation and Selection
 
@@ -50,7 +50,7 @@ If an object has children, a `-/+` button to the left of the name will let you c
 
 **Double Click** an object to center it in view.
 
-![Scene Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-scene.png)
+![Scene Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-scene-panel.png)
 
 Click **Delete** button or press **Delete** on keyboard to delete selected objects.
 
@@ -72,7 +72,7 @@ Click **Rename** to rename the asset. Asset names must be unique to the scene.
 
 Click **Delete** to delete the selected asset and all the PixelBox instances that use it (and their children).
 
-![Assets Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-assets.png)
+![Assets Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-assets-panel.png)
 
 Click **New** to create a new empty asset. Scene Editor will prompt you for asset name and size.
 
@@ -84,7 +84,7 @@ This panel lets you edit properties for selected objects.
 
 All objects have common properties, such as name, position / rotation / scale, visibility, shadow flags. Objects also have properties specific to their type. These specialized properties are displayed when only one object is selected, or all objects selected are of the same type.
 
-![Properties Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-properties.png)
+![Properties Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-properties-panel.png)
 
 ### Object3D Section
 
@@ -112,17 +112,19 @@ _"JSON"_ means that the editor will attempt to JSON-encode the value you enter. 
 
 _"Object3D"_ will let you pick an object in the scene (same as **Look At** button in **Object3D** section).
 
-## File Menu
+## Menus
 
-### New Scene
+![Menus](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-scene-menus.png)
+
+### File / New Scene
 
 **New Scene** will create a new scene. 
 
-### Import
+### File / Import
 
 **Import** will display an import dialog. Import dialog expects you to drag and drop files into the window. You can only import previously saved *.scene* or *.b64* files. Importing a scene file will replace currently loaded scene for editing. Importing assets will add them to currently loaded scene. You can drag files into the Scene Editor without opening the dialog first - it will appear upon dragging the files over.
 
-### Export
+### File / Export
 
 **Export** will open export dialog, letting you save your scene and assets.
 
@@ -136,16 +138,16 @@ _"Object3D"_ will let you pick an object in the scene (same as **Look At** butto
 
 Click on each file to save it to disk.
 
-### Hold and Fetch
+### File / Hold and Fetch
 
 **Hold** stores currently loaded scene and all PixelBox assets in application cache called *localStorage*. Note that if you're running Scene Editor from the web browser, *localStorage* is limited to about 5Mb, and storing scenes may result in lost data. Running the Scene Editor as Google Chrome extension gives you unlimited space.
 
 **Fetch** restores the scene from *localStorage*, replacing currently loaded scene.
 
-### Reset Editor
+### File / Reset Editor
 
 This command will clear storage, reset panel positions and any stored data in the Scene and Sprite Editors.
 
-## Edit
+## Edit / 
 
 ## View
