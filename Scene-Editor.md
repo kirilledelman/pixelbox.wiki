@@ -86,15 +86,31 @@ All objects have common properties, such as name, position / rotation / scale, v
 
 ![Properties Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-properties.png)
 
-### Object3D Sub-Panel
+### Object3D Section
 
-There some extra buttons in the Object3D section of Properties Panel. Store **XYZ**, **Rotation**, and **Scale** will store the corresponding values in memory, and *Restore** button will restore all stored values to selected object. This let you quickly copy exact position, or rotation, or scale from one object to another, without having to copy / paste values.
+There some extra buttons in the **Object3D** section of Properties Panel. Store **XYZ**, **Rotation**, and **Scale** will store the corresponding values in memory, and **Restore** button will restore all stored values to selected object. This let you quickly copy exact position, or rotation, or scale from one object to another, without having to copy / paste values.
 
 **Look At** lets you pick another object to rotate the selection to.
 
 **From View** will move and orient selected object to match the editor's camera. Use this to position scene cameras by first position editor camera, then selecting the scene camera and clicking **From View**.
 
 **To View** copies position and orientation from selected object to editor camera.
+
+### Targeting Lights
+
+Directional and Spot Lights require a target, an actual object to point at to work. Use **Look At** button in **Object3D** section, or click on the grey text box labeled "Target" in **Light** section of properties to pick target.
+
+Note that if your Directional or Spot Light is child of a template, the target must be child of the same template.
+
+### Custom Properties
+
+Any object can have extra properties added. These properties will become Javascript properties when the scene is populated with `populateWith` method of `THREE.PixelBoxScene`.
+
+A property can be a generic "JSON" type, or an reference to an object in the scene with "Object3D" type.
+
+"JSON" means that the editor will attempt to JSON-encode the value you enter. If you enter valid JSON, the value can be an object, or an array. Numbers are valid as entered as well. If it's unable to `JSON.parse` the value, it will become a regular string.
+
+"Object3D" will let you pick an object in the scene (same as **Look At** button in **Object3D** section).
 
 ## File
 
