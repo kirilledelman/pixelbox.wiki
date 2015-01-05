@@ -134,10 +134,17 @@ _"Object3D"_ will let you pick an object in the scene (same as **Look At** butto
 
 **Separate Assets** will pack each asset into its own file. This is useful if you're reusing assets between scenes.
 
-To save each exported file, you must click on it. The files aren't actually genera
+Click on each file to save it to disk.
 
+### Hold and Fetch
 
+**Hold** stores currently loaded scene and all PixelBox assets in application cache called *localStorage*. Note that if you're running Scene Editor from the web browser, *localStorage* is limited to about 5Mb, and storing scenes may result in lost data. Running the Scene Editor as Google Chrome extension gives you unlimited space.
 
+**Fetch** restores the scene from *localStorage*, replacing currently loaded scene.
+
+### Reset Editor
+
+This command will clear storage, reset panel positions and any stored data in the Scene and Sprite Editors.
 
 ## Edit
 
