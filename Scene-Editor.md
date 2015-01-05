@@ -160,4 +160,15 @@ Copies currently selected objects, along with any children they have, and used a
 
 **Paste Into** will place currently copied objects as a children of currently selected object.
 
-### View 
+### View / Show Options
+
+**Show all labels** displays the names for all of scene objects in the 3D view.
+
+**Selected objects only** displays only the names of selected objects in the scene.
+
+**No labels** hides all object labels.
+
+### View / Reset zoom
+
+Resets the 3D view camera.
+
