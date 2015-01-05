@@ -8,6 +8,14 @@ Sprite Editor is part painting application, part animator.
 * [Installation](#installation)
 * [Navigation](#navigation)
 * [Painting](#painting)
+* [Paint Panel](#paint-panel)
+* [Selection Panel](#selection-panel)
+* [Anchors Panel](#anchors-panel)
+* [Timeline and Frames Panel](#timeline-and-frames-panel)
+* [Animations Panel](#animations-panel)
+* [Lights Panel](#lights-panel)
+* [Preview Panel](#preview-panel)
+* [Menu](#menu)
 
 ## Installation
 
