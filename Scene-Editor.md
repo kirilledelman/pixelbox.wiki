@@ -2,6 +2,11 @@
 
 PixelBox Scene Editor is designed to edit and output *.scene* files. These files contain scene definitions, used to construct / populate instances of `THREE.PixelBoxScene` using `populateWith` method.
 
+### Quick Jump
+* [Installation](#Installation)
+* [Navigation and Selection](#Navigation-and-Selection)
+
+
 ## Installation
 
 Scene Editor can [run in a browser](http://gogoat.com/pixelbox/editor) (Google Chrome strongly recommended). The preferred method, however is to run as Google Chrome extension.
