@@ -86,6 +86,16 @@ All objects have common properties, such as name, position / rotation / scale, v
 
 ![Properties Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-properties.png)
 
+### Object3D Sub-Panel
+
+There some extra buttons in the Object3D section of Properties Panel. Store **XYZ**, **Rotation**, and **Scale** will store the corresponding values in memory, and *Restore** button will restore all stored values to selected object. This let you quickly copy exact position, or rotation, or scale from one object to another, without having to copy / paste values.
+
+**Look At** lets you pick another object to rotate the selection to.
+
+**From View** will move and orient selected object to match the editor's camera. Use this to position scene cameras by first position editor camera, then selecting the scene camera and clicking **From View**.
+
+**To View** copies position and orientation from selected object to editor camera.
+
 ## File
 
 ## Edit
