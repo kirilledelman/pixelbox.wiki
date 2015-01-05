@@ -20,7 +20,7 @@ Click on any object in view to select it, **Shift + Click** to add to selection,
 
 Click in empty space, or press **Escape** to deselect all objects.
 
-## Transform with Mouse
+### Transform with Mouse
 
 **Drag** a selected object in view to move selection in the plane perpendicular to the view. Hold **Shift** to constrain motion in planes aligned to the X, Y, Z axis.
 
@@ -28,7 +28,7 @@ Click in empty space, or press **Escape** to deselect all objects.
 
 **Ctrl + Drag** a selected object to scale it.
 
-## Transform with Keyboard
+### Transform with Keyboard
 
 **Arrow Keys** will move selected objects along their local X, Y, Z axis.
 
@@ -60,9 +60,23 @@ Click **Add Object** dropdown to pick a type of object to add to the scene from 
 
 ## Assets Panel
 
-Assets panel
+Assets are blueprints for PixelBox sprites. Modifying an asset updates all the PixelBox sprites in the scene.
+
+Assets panel lists all PixelBox sprite assets in the scene, along with their use count.
+
+Click **Add to Scene** button to add PixelBox sprite with currently selected asset to the scene. If there's an object selected, the selected asset will be added as a sibling to selected. If you hold **Shift**, the asset will be added as a child of selected object.
+
+You can also drag an asset onto an object in **Scene Panel**, or object label in the 3d view to add PixelBox with selected asset as 
+
+Click **Rename** to rename the asset. Asset names must be unique to the scene.
+
+Click **Delete** to delete the selected asset and all the PixelBox instances that use it (and their children).
 
 ![Assets Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/editor-screen-assets.png)
+
+Click **New** to create a new empty asset. Scene Editor will prompt you for asset name and size.
+
+To edit an asset in [Sprite Editor](Sprite-Editor), **Double Click** on it in **Assets Panel**.
 
 ## Properties Panel
 
