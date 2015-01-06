@@ -149,8 +149,23 @@ This panel lets you preview animation and perform operations on frames or groups
 
 ## Animations Panel
 
+**Animations Panel** lets you edit animations and their ranges.
+
 ![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-animations.png)
 
+**Add** button creates a new animation.
+
+**Dupe** button creates a duplicate of selected animation.
+
+**Delete** button will delete selected animation.
+
+Select animations by clicking on them in the list. Deselect animations by clicking in the empty space below the last one in the list. Selected animation's properties will appear on the bottom of the panel.
+
+Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim`, and `gotoAndStop` methods, and in Scene Editor. FPS is the base speed of the animation in frames per second. Start and length set animation range for looping. Meta is a field that can be used to pass data to event listeners when the animation starts playing. PixelBox sprite will dispatch `"anim-meta"` event when an animation with non-empty Meta field starts playing.
+
+** assign from range** sets the current start and length from a range of frames selected on the **Timeline**.
+
+** copy to range** copies current start and length range to the selected frame range on the **Timeline**.
 
 ## Lights Panel
 
