@@ -14,7 +14,7 @@ In `renderBufferDirect` function add an if/else case for PixelBox rendering:
 		}
 		
 		var position = geometry.attributes.position;
-		_gl.drawArrays( _gl.POINTS, object.vertexBufferStart, object.vertexBufferLength);
+		_gl.drawArrays( _gl.POINTS, object.vertexBufferStart, object.vertexBufferLength );
 		_this.info.render.points += object.vertexBufferLength;
 					
 		_this.info.render.calls ++;			
