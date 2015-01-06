@@ -43,9 +43,21 @@ Hold **Shift + Alt** and click on voxels to pick up the color, glow and opacity 
 
 ## Paint Panel
 
+This panel contains settings that affect painting.
+
 ![Paint Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-paint.png)
 
+**Cont** is a switch that toggles continuous mode (default is on). In continuous mode, each new added voxel is required to be next to a previously placed one. In other words, this switch prevents voxels flying off the surface you're painting, when you move the mouse off into empty space.
 
+**Fill** toggles fill mode. In fill mode, clicking on an existing voxel flood-fills it and attached neighbors of the same color with current color. Note that filling with 0 opacity is equivalent to erasing voxels.
+
+**Size** slider controls the brush size.
+
+**Paint Alpha** slider affects how much of current color is added to voxels. When painting / adding voxels, **Paint Alpha** is multiplied by **Opacity** to determine the final alpha of added voxel. When holding **Shift** during painting, the existing voxel's color and alpha are affected by the current color proportionally to **Paint Alpha** value.
+
+**Opacity** slider is the selected voxel opacity value.
+
+Think of "opacity" as part of voxel's color - Red, Green, Blue, Opacity. "Paint alpha" affects application of this color as a whole during painting.
 
 ## Selection Panel
 
