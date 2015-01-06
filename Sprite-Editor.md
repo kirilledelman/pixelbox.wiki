@@ -87,7 +87,7 @@ Anchors are placeholder object used to attach other objects to PixelBox sprites.
 
 ![Anchors Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-anchors.png)
 
-Existing show up as 3 axis placeholders. Selected anchors look like colored cubes with axis protruding from their sides.
+Anchors show up in the main view as 3 axis placeholders. Selected anchors look like colored cubes with axis protruding from their sides.
 
 To select an anchor, click on it in the list. To deselect anchors, click in the empty space below the last anchor in the list.
 
@@ -104,6 +104,8 @@ When an anchor is selected, the **Arrow Keys** move it around (instead of moving
 When any anchor is selected, a sub-panel will appear on the bottom of **Anchors Panel**.
 
 On this sub-panel you can edit anchor's name, position, rotation, and scale. Meta is a field that can be used to pass data to event listeners when PixelBox sprite is animated. When an anchor has non-empty meta field on a frame, PixelBox sprite will dispatch `"anchor-meta"` event.
+
+The checkbox next to anchor's name in the list controls the anchor's visibility in the current frame.
 
 **copy anchor values to all frames** button will overwrite all animated values in other frames with current position, rotation, scale and visibility.
 
