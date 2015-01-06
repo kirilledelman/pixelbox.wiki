@@ -56,26 +56,26 @@ Tween object's position to a specific value:
 
 	var potato = new THREE.Object3D();
 	
-	potato.tween({ 	
-				target: potato.position,
-				to: new THREE.Vector3(100, 0, 0),
-				duration: 5,
-				done: function( tweenObj ){
+	potato.tween( { 	
+				target : potato.position,
+				to : new THREE.Vector3( 100, 0, 0 ),
+				duration : 5,
+				done : function( tweenObj ) {
 					console.log("Potato arrived to its destination.");
 				}
-		     });
+		     } );
 
 Tween light's intensity:
 
-	var pointLight = new THREE.PointLight(0xffffff, 100);
+	var pointLight = new THREE.PointLight( 0xffffff, 100 );
 
-	pointLight.tween({
-				prop: "intensity",
-				from: 0,
-				to: 5,
-				easing: Math.easeOutSine
+	pointLight.tween( {
+				prop : "intensity",
+				from : 0,
+				to : 5,
+				easing : Math.easeOutSine
 			}
-		});
+		} );
 
 ## Miscellaneous
 
