@@ -21,4 +21,4 @@ In `renderBufferDirect` function add an if/else case for PixelBox rendering:
 	
 	} /* end PixelBox */
 
-This code is very similar to THREE.PointCloud drawing code, but adds offsets for WebGL point drawing call. PixelBox sprites store multiple animation frames in a single buffer and require setting buffer offsets for  current frame.
+This code is nearly identical to THREE.PointCloud drawing code, but adds offsets for WebGL particle drawing call. PixelBox sprites store multiple animation frames in a single buffer and require setting buffer offsets for  current frame.
