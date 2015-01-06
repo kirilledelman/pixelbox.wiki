@@ -1,8 +1,8 @@
 # Sprite Editor
 
-PixelBox Sprite Editor is designed to edit *.b64* files. These files contain PixelBox sprite assets, used to instantiate `THREE.PixelBox` class.
+PixelBox **Sprite Editor** is designed to edit *.b64* files. These files contain PixelBox sprite assets, used to instantiate `THREE.PixelBox` class.
 
-Sprite Editor is part painting application, part animator.
+**Sprite Editor** is part painting application, part animator.
 
 ### Quick Jump
 * [Installation](#installation)
@@ -16,15 +16,15 @@ Sprite Editor is part painting application, part animator.
 * [Animations Panel](#animations-panel)
 * [Lights Panel](#lights-panel)
 * [Preview Panel](#preview-panel)
-* [Menu](#menu)
+* [Menus](#menus)
 * [Paste Panel](#paste-panel)
 * [Keyboard shortcuts](#keyboard-shortcuts)
 
 ## Installation
 
-Sprite Editor is part of Scene Editor. It's invoked by **Double Clicking** on an asset in **Asset Panel**.  See [Scene Editor / Installation](Scene-Editor#installation).
+**Sprite Editor** is part of **Scene Editor**. It's invoked by **Double Clicking** on an asset in **Asset Panel**.  See [Scene Editor / Installation](Scene-Editor#installation).
 
-Sprite Editor can [run in a browser](http://gogoat.com/pixelbox/editor/editor.html), but you may run into `localStorage` limits and potentially lose data.
+**Sprite Editor** can [run in a browser](http://gogoat.com/pixelbox/editor/editor.html), but you may run into `localStorage` limits and potentially lose data.
 
 ![Sprite Editor](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-editor.png)
 
@@ -162,7 +162,7 @@ This panel lets you preview animation and perform operations on frames or groups
 
 Select animations by clicking on them in the list. Deselect animations by clicking in the empty space below the last one in the list. Selected animation's properties will appear on the bottom of the panel.
 
-Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim`, and `gotoAndStop` methods, and in the Scene Editor. FPS is the base speed of the animation in frames per second. Start and length set animation range for looping. Meta is a field that can be used to pass data to event listeners when the animation starts playing. PixelBox sprite will dispatch `"anim-meta"` event when an animation with non-empty Meta field starts playing.
+Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim`, and `gotoAndStop` methods, and in the **Scene Editor**. FPS is the base speed of the animation in frames per second. Start and length set animation range for looping. Meta is a field that can be used to pass data to event listeners when the animation starts playing. PixelBox sprite will dispatch `"anim-meta"` event when an animation with non-empty Meta field starts playing.
 
 **assign from range** sets the current start and length from a range of frames selected on the **Timeline**.
 
@@ -170,17 +170,15 @@ Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim
 
 ## Lights Panel
 
-**Lights Panel** lets you adjust lights. The lights only exist for previewing / editing purposes and are not saved with the edited asset.
+Every supported light type has a tab on **Lights Panel**, allowing you to adjust lights' color, intensity, and direction. The lights only exist for previewing purposes and are not saved with the edited asset.
 
 ![Lights Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-lights.png)
 
-All supported light types have a tab on this panel, letting you adjust their color, intensity, and direction.
-
 ## Preview Panel
 
-**Preview Panel** contains asset settings that affect sprite lighting and optimization.
+**Preview Panel** contains settings that affect PixelBox sprite lighting and optimization.
 
-These settings are saved with the asset, and affect how model's normals and occlusion values are calculated.
+These settings are saved with the asset, and determine how model's normals and occlusion values are calculated.
 
 ![Preview Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-preview.png)
 
@@ -194,9 +192,31 @@ These settings are saved with the asset, and affect how model's normals and occl
 
 **Floor* switch toggles voxel's initial normal direction being "up", instead of "out". With this turned on, a single layer of voxels painted on the "floor" (X/Z plane) will appear correctly facing upwards. With the switch turned off, the voxels' normals will face away from model's center, which may not always look correctly.
 
-## Menu
+## Menus
 
-![Menu](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
+![Menus](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
+
+### File / Save Changes
+
+Saves changes made to this asset back to **Scene Editor**.
+
+### File / Import
+
+Presents an import dialog for **Sprite Editor**. You can paste JSON or LZ-String encoded asset into the box and hit **Import**.
+
+### File / Export
+
+Presents an export dialog for **Sprite Editor**. This dialog lets you manually copy out the JSON or LZ-String compressed representation of the asset.
+
+### File / Hold, Fetch
+
+**Hold** stores currently loaded scene and all PixelBox assets in application cache called _localStorage_. Note that if you're running **Scene Editor** from the web browser, _localStorage_ is limited to about 5Mb, and storing scenes may result in lost data. Running the **Scene Editor** as Google Chrome extension gives you unlimited space.
+
+**Fetch** restores the scene from _localStorage_, replacing currently loaded scene.
+
+
+### File / 
+
 
 ## Paste Panel
 
