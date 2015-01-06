@@ -16,6 +16,7 @@ Sprite Editor is part painting application, part animator.
 * [Lights Panel](#lights-panel)
 * [Preview Panel](#preview-panel)
 * [Menu](#menu)
+* [Keyboard shortcuts](#keyboard-shortcuts)
 
 ## Installation
 
@@ -61,7 +62,18 @@ Think of "opacity" as part of voxel's color - Red, Green, Blue, Opacity. "Paint 
 
 ## Selection Panel
 
+Selection is a rectangular volume used to limit the area affected by painting operations. Note that selection can also be adjusted quickly using [Keyboard shortcuts](#keyboard-shortcuts).
+
 ![Selection Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-selection.png)
+
+**Box** tab lets you adjust selection box in two ways - **extents** and **size**. Extents lets you adjust min / max numbers for each axis, and size has coordinate and size in that axis.
+
+**X Plane** causes the selection to be a flat plane perpendicular to the X plane. The slider will move the selection along the X axis.
+
+**Y Plane** causes the selection to be a flat plane perpendicular to the Y plane. The slider will move the selection along the Y axis.
+
+**Z Plane** causes the selection to be a flat plane perpendicular to the Z plane. The slider will move the selection along the Z axis.
+
 
 ## Anchors Panel
 
@@ -89,3 +101,5 @@ Think of "opacity" as part of voxel's color - Red, Green, Blue, Opacity. "Paint 
 ## Menu
 
 ![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
+
+## Keyboard Shortcuts
