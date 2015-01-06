@@ -74,6 +74,12 @@ Selection is a rectangular volume used to limit the area affected by painting op
 
 **Z Plane** causes the selection to be a flat plane perpendicular to the Z plane. The slider will move the selection along the Z axis.
 
+On **Box** tab, there are some shortcuts for affecting selection:
+
+* **hug** - causes the selection to shrink-wrap all voxels in current frame.
+* **grow** - expands selection by 1 unit in all three dimensions.
+* **shrink** - shrinks selection by 1 unit in all three dimensions.
+* **reset** - makes the selection fill the whole paintable volume.
 
 ## Anchors Panel
 
