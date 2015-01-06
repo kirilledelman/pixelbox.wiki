@@ -39,7 +39,7 @@ In your page initialization code (inside `$(document).ready(function(){ ... });`
 
 	if ( !renderer.init() ) {
 
-		alert("Your browser doesn't support WebGL");
+		alert( "Your browser doesn't support WebGL" );
 		return;
 
 	}
