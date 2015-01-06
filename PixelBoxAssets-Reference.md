@@ -24,9 +24,9 @@ Global instance stored in the variable `window.assets` is auto-created by includ
 
 * `.done( )` - (Function) callback function that will be called after all assets have been loaded.
 
-Loaded assets are accessible via `assets.cache.get(name)`, where `name` is scene name, or asset name e.g. `get('example1')`.
+Loaded assets are accessible via `assets.cache.get( name )`, where `name` is scene name, or asset name e.g. `get( 'example1' )`.
 
-For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `assets.cache.get('images/potato.jpg')`
+For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `assets.cache.get( 'images/potato.jpg' )`
 
 ---
 
