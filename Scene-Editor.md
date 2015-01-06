@@ -1,6 +1,6 @@
 # Scene Editor
 
-PixelBox Scene Editor is designed to edit and output *.scene* files. These files contain scene definitions, used to construct / populate instances of `THREE.PixelBoxScene` using `populateWith` method.
+PixelBox **Scene Editor** is designed to edit and output *.scene* files. These files contain scene definitions, used to construct / populate instances of `THREE.PixelBoxScene` using `populateWith` method.
 
 ### Quick Jump
 * [Installation](#installation)
@@ -14,7 +14,7 @@ PixelBox Scene Editor is designed to edit and output *.scene* files. These files
 
 ## Installation
 
-Scene Editor can [run in a browser](http://gogoat.com/pixelbox/editor) (Google Chrome strongly recommended). The preferred method, however is to run as Google Chrome extension.
+**Scene Editor** can [run in a browser](http://gogoat.com/pixelbox/editor) (Google Chrome strongly recommended). The preferred method, however is to run as Google Chrome extension.
 
 Open Google Chrome, click **Window / Extensions**, or click the options button and choose **More Tools / Extensions**.
 
@@ -84,7 +84,7 @@ Click **Delete** to delete the selected asset and all the PixelBox instances tha
 
 ![Assets Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-assets-panel.png)
 
-Click **New** to create a new empty asset. Scene Editor will prompt you for asset name and size.
+Click **New** to create a new empty asset. **Scene Editor** will prompt you for asset name and size.
 
 To edit an asset in [Sprite Editor](Sprite-Editor), **Double Click** on it in **Assets Panel**.
 
@@ -132,7 +132,7 @@ _"Object3D"_ will let you pick an object in the scene (same as **Look At** butto
 
 ### File / Import
 
-**Import** will display an import dialog. Import dialog expects you to **drag and drop files** into the window. You can only import previously saved *.scene* or *.b64* files. Importing a scene file will replace currently loaded scene for editing. Importing assets will add them to currently loaded scene. You can drag files into the Scene Editor without opening the dialog first - it will appear upon dragging the files over.
+**Import** will display an import dialog. Import dialog expects you to **drag and drop files** into the window. You can only import previously saved *.scene* or *.b64* files. Importing a scene file will replace currently loaded scene for editing. Importing assets will add them to currently loaded scene. You can drag files into the **Scene Editor** without opening the dialog first - it will appear upon dragging the files over.
 
 ### File / Export
 
@@ -150,13 +150,13 @@ Click on each file to save it to disk.
 
 ### File / Hold, Fetch
 
-**Hold** stores currently loaded scene and all PixelBox assets in application cache called *localStorage*. Note that if you're running Scene Editor from the web browser, *localStorage* is limited to about 5Mb, and storing scenes may result in lost data. Running the Scene Editor as Google Chrome extension gives you unlimited space.
+**Hold** stores currently loaded scene and all PixelBox assets in application cache called *localStorage*. Note that if you're running **Scene Editor** from the web browser, *localStorage* is limited to about 5Mb, and storing scenes may result in lost data. Running the **Scene Editor** as Google Chrome extension gives you unlimited space.
 
 **Fetch** restores the scene from *localStorage*, replacing currently loaded scene.
 
 ### File / Reset Editor
 
-This command will clear storage, reset panel positions and any stored data in the Scene and Sprite Editors.
+This command will clear storage, reset panel positions and any stored data in the **Scene Editor** and **Sprite Editor**.
 
 ### Edit / Copy, Cut
 
@@ -186,9 +186,9 @@ Resets the 3D view camera.
 
 ![Templates and Instances](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-instances.png)
 
-Checking **Template** box on an object makes that object and all its children part of a template. Templates don't appear in the scene, but can be instantiated in Javascript by calling `instantiate("templateName")` on `THREE.PixelBoxScene`, or by placing **Instances** of that template in the Scene Editor.
+Checking **Template** box on an object makes that object and all its children part of a template. Templates don't appear in the scene, but can be instantiated in Javascript by calling `instantiate("templateName")` on `THREE.PixelBoxScene`, or by placing **Instances** of that template in the **Scene Editor**.
 
-**Templates** and **Instances** let you quickly create an entire object hierarchy on demand (like spawning a plasma projectile with light already attached). It can also help design and maintain more complex levels in Scene Editor, because editing a template will immediately update all of the instances.
+**Templates** and **Instances** let you quickly create an entire object hierarchy on demand (like spawning a plasma projectile with light already attached). It can also help design and maintain more complex levels in **Scene Editor**, because editing a template will immediately update all of the instances.
 
 ## About Anchors
 
