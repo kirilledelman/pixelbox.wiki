@@ -12,7 +12,7 @@ THREE.PointCloud-based voxel sprite.
 
 * `.asset` - (Object) the asset used to create this sprite. Multiple instances of the same sprite will refer to the same object.
 
-* `.anchors` - (Object) key-value object referencing all anchors in this sprite by name. Each anchor is a THREE.Object3D instance.
+* `.anchors` - (Object) key-value object referencing all anchors in this sprite by name. Each anchor is a THREE.Object3D instance. Anchors' transforms, and visibility are auto-updated with current frame, unless an anchor has `.detached` property set to `true`;
 
 * `.frame` - (Number) current animation frame.
 
