@@ -12,7 +12,9 @@ PixelBox is my contribution back to three.js community, and I hope others will b
 
 `THREE.PixelBox` is a class that represents a voxel sprite. PixelBox sprites are children of `THREE.PixelBoxScene`, which is managed by `THREE.PixelBoxRenderer`.
 
-PixelBoxScenes are populated with scene definitions (*.scene* files) that are created using supplied [Scene Editor](Scene-Editor) (also written in Javascript, open source). Scene definitions describe scene structure, lighting, and initial state of all objects in the scene. Each scene definition is intended to be a "level" in a game. Scene definition can have embedded PixelBox sprite assets (*.b64* files), which define the look and animations of the sprite and can be used to construct PixelBox instances on the fly. Sprite assets themselves are edited inside [Sprite Editor](Sprite-Editor). Sprites assets can be loaded separately from scene definitions, if they have to persist between "levels".
+PixelBoxScenes are populated with scene definitions (*.scene* files) that are created using supplied [Scene Editor](Scene-Editor) (also written in Javascript, open source). Scene definitions describe scene structure, lighting, and initial state of all objects in the scene. Each scene definition is intended to be a "level" in a game.
+
+Scene definition can have embedded PixelBox sprite assets (*.b64* files), which define the look and animations of the sprite and can be used to construct PixelBox instances on the fly. Sprite assets themselves are edited inside [Sprite Editor](Sprite-Editor). Sprites assets can be loaded separately from scene definitions, if they have to persist between "levels".
 
 Scene definitions and sprite assets can be preloaded using `THREE.PixelBoxAssets` class.
 
