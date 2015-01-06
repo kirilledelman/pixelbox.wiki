@@ -30,7 +30,7 @@ PixelBox **Sprite Editor** is designed to edit *.b64* files. These files contain
 
 ## Navigation
 
-Press down **Left Mouse Button** outside of white selection box and drag to rotate. Use Right Mouse Button to pan, and Mouse Wheel to zoom. If you hold **Control** key, you can press and rotate anywhere.
+Press down **Left Mouse Button** outside of white selection box and drag to rotate. Use **Right Mouse Button** to pan, and **Mouse Wheel** to zoom. If you hold **Control** key, you can press and rotate anywhere.
 
 ## Painting
 
