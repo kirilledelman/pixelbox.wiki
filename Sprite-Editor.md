@@ -260,7 +260,24 @@ Resets the camera in the 3D view.
 
 ## Paste Panel
 
+**Paste Panel** appears while in **Paste Mode**, after selection is copied and then pasted. While in **Paste Mode**, you can adjust the transform of the voxels before committing.
+
+**Arrow Keys** will move floating pasted voxels along the axis.
+
+**Mouse Drag** will move them in a plane perpendicular to the camera.
+
+You can adjust the values manually in the **Paste Panel** for more precision.
+
 ![Paste Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-paste.png)
 
+**Flip X, Y, Z** will mirror the pasted voxels along an axis.
+
+**Store Transform** checkbox determines whether the accepted transform of the pasted voxels will be remembered when **Accept** is clicked. If checked, the next time you paste, the pasted voxels will begin in the same position as before. Unchecked, they'll start from where they were copied.
+
+This is useful when duplication part of a model multiple times with a small offset.
+
+**Store**, **Recall**, and **Reset** are for manually storing and recalling current floating paste position.
+
+Click **Accept** or press **Enter** when ready to commit floating pasted voxels to their position, or click **Cancel** or press **Escape** to cancel pasting operation.
 
 ## Keyboard Shortcuts
