@@ -285,7 +285,9 @@ Click **Accept** or press **Enter** when ready to commit floating pasted voxels 
 ### File
 
 **Ctrl + N** create new
+
 **Ctrl + S** hold
+
 **Ctrl + E** export data
 
 ### Selection
@@ -293,38 +295,55 @@ Click **Accept** or press **Enter** when ready to commit floating pasted voxels 
 **Arrow Keys** move selection
 
 **(⌘ or Ctrl) + C** copy selection
+
 **(⌘ or Ctrl) + X** cut selection
+
 **(⌘ or Ctrl) + V** paste
+
 **Enter** accept paste placement
+
 **Escape** cancel paste
 
 **F** fill selection
+
 **Delete** clear selection
+
 **+ -** inflate, deflate selection
+
 **[ ]** move plane (Selection X,Y,Z mode)
+
 **Shift + Ctrl** selection manipulation mode
 
 ### Frames
 
 **< >** frame forward/reverse
+
 **Space** play/stop
 
 ### Undo
 
 **(⌘ or Ctrl) + Z** undo
+
 **Shift + (⌘ or Ctrl) + Z** redo
 
 ### Timeline
 
 **Left Mouse Button** drag frames to reorder
+
 **Shift + Left Mouse Button** select frame range
+
 **Shift + (⌘ or Ctrl) + C** copy frame range
+
 **Shift + (⌘ or Ctrl) + X** cut frame range
+
 **Shift + (⌘ or Ctrl) + V** paste frame range
 
 ### Painting Modifiers
 
 **Shift** replace existing pixels only
+
 **Alt** subtract pixels
+
 **Shift + Alt** eyedropper mode
+
 **Ctrl** rotate model, don't paint
