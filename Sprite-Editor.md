@@ -122,11 +122,30 @@ The timeline displays frames and animations in the currently edited PixelBox ass
 
 To change current frame, click on the desired frame thumbnail, or use the slider on the bottom. To select a range of frames (for multi-frame operations in **Frames Panel**), click on the first frame and then **Shift Click** on the last frame in range.
 
+You can reorder single frames by dragging a frame thumbnail to its new place. To reorder groups of frames, use **Cut** and **Paste** commands from **Frames Panel / Frame Range** menu.
+
 **3/4 view** and **cam angle** switches between default thumbnail angle and angle based on current 3D view camera angle.
 
 ## Frames Panel
 
+This panel lets you preview animation and perform operations on frames or groups of frames. 
+
 ![Frames Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-frames.png)
+
+**Add** button will add an empty frame after current.
+
+**Dupe** button will duplicate current frame.
+
+**Move Left** and **Move Right** moves current frame forward or back. You can also reorder frames by dragging them on the timeline.
+
+**Delete** deletes current frame.
+
+**Frame Range** menu applies to a range of frames. To select a range of frames, click on the first frame on the **Timeline**, then **Shift + Click** on the last one. Operations in **Frame Range** menu apply to this range.
+
+* **Select All** selects all frames on the timeline.
+* **Copy**, **Cut**, and **Paste** will cut, copy and paste a while range of frames. Pasting happens after currently selected frame.
+* **Reverse Frames** will reverse the order of the frames in the selected range.
+* **Delete** will delete frames in range.
 
 ## Animations Panel
 
