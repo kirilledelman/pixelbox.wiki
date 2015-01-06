@@ -52,7 +52,7 @@ This panel contains settings that affect painting.
 
 **Cont** is a switch that toggles continuous mode (default is on). In continuous mode, each new added voxel is required to be next to a previously placed one. In other words, this switch prevents voxels flying off the surface you're painting, when you move the mouse off into empty space.
 
-**Fill** toggles fill mode. In fill mode, clicking on an existing voxel flood-fills it and attached neighbors of the same color with current color. Note that filling with 0 opacity is equivalent to erasing voxels.
+**Fill** toggles **Fill Mode**. In **Fill Mode**, clicking on an existing voxel flood-fills it and attached neighbors of the same color with current color. Note that filling with 0 opacity is equivalent to erasing voxels. Holding **Shift** while filling will clip filling operation to currently selected volume.
 
 **Size** slider controls the brush size.
 
@@ -214,9 +214,49 @@ Presents an export dialog for **Sprite Editor**. This dialog lets you manually c
 
 **Fetch** restores the scene from _localStorage_, replacing currently loaded scene.
 
+### Edit / Resize Asset
 
-### File / 
+Displays **Resize Dialog**, which allows you pad or crop edited asset.
 
+Pre X, Y, Z numbers add or delete space near origin on each axis. Post X, Y, Z numbers add or delete voxels on the outer side of the object.
+
+Positive numbers add space, negative numbers crop space away. Zero makes no change.
+
+For example, if you had an filled cube asset 8 x 8 x 8, and entered `+2` in **pre X**, `-2` in **Post Y**, you would get back 10 x 6 x 8 object back, with 2 units of empty space at X = 0 and X = 1.
+
+When the dialog first appears, its values are pre-filled from current selection box. Clicking **Resize** would crop the asset to the selection.
+
+Resizing an asset is not undo-able.
+
+### Edit / Cut, Copy, Paste
+
+Copies or cuts the area within current selection.
+
+Pasting will enter **Paste Mode** and display [Paste Panel](#paste-panel).
+
+### Edit / Fill Selection
+
+Fills currently selected volume with current color.
+
+### Edit / Clear Selection
+
+Deletes voxels inside selection
+
+### Edit / Add Sphere
+
+Fills a sphere inside selection. For a perfect sphere make sure your selection's width, height, and depth are equal.
+
+### View / Show Floor Plane
+
+Toggles the display of floor below the edited model. Floor can be useful for previewing shadows. Default is on.
+
+### View / Background Color
+
+Lets you pick the background color for **Sprite Editor**.
+
+### View / Reset Zoom
+
+Resets the camera in the 3D view.
 
 ## Paste Panel
 
