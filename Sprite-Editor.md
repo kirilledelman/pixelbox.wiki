@@ -11,7 +11,8 @@ Sprite Editor is part painting application, part animator.
 * [Paint Panel](#paint-panel)
 * [Selection Panel](#selection-panel)
 * [Anchors Panel](#anchors-panel)
-* [Timeline and Frames Panel](#timeline-and-frames-panel)
+* [Timeline and Frames Panel](#timeline)
+* [Frames Panel](#frames-panel)
 * [Animations Panel](#animations-panel)
 * [Lights Panel](#lights-panel)
 * [Preview Panel](#preview-panel)
@@ -113,9 +114,17 @@ The checkbox next to anchor's name in the list controls the anchor's visibility 
 
 Note that an anchor with a special name `PIVOT`, if exists, will be used as sprite pivot point during transformations. In its absence the center of the object is used as a pivot. Pivot anchor can't be animated (only the first frame is used).
 
-## Timeline and Frames Panel
+## Timeline
+
+The timeline displays frames and animations in the currently edited PixelBox asset. 
 
 ![Timeline](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-timeline.png)
+
+To change current frame, click on the desired frame thumbnail, or use the slider on the bottom. To select a range of frames (for multi-frame operations in **Frames Panel**), click on the first frame and then **Shift Click** on the last frame in range.
+
+**3/4 view** and **cam angle** switches between default thumbnail angle and angle based on current 3D view camera angle.
+
+## Frames Panel
 
 ![Frames Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-frames.png)
 
