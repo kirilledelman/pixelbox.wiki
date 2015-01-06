@@ -161,22 +161,40 @@ This panel lets you preview animation and perform operations on frames or groups
 
 Select animations by clicking on them in the list. Deselect animations by clicking in the empty space below the last one in the list. Selected animation's properties will appear on the bottom of the panel.
 
-Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim`, and `gotoAndStop` methods, and in Scene Editor. FPS is the base speed of the animation in frames per second. Start and length set animation range for looping. Meta is a field that can be used to pass data to event listeners when the animation starts playing. PixelBox sprite will dispatch `"anim-meta"` event when an animation with non-empty Meta field starts playing.
+Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim`, and `gotoAndStop` methods, and in the Scene Editor. FPS is the base speed of the animation in frames per second. Start and length set animation range for looping. Meta is a field that can be used to pass data to event listeners when the animation starts playing. PixelBox sprite will dispatch `"anim-meta"` event when an animation with non-empty Meta field starts playing.
 
-** assign from range** sets the current start and length from a range of frames selected on the **Timeline**.
+**assign from range** sets the current start and length from a range of frames selected on the **Timeline**.
 
-** copy to range** copies current start and length range to the selected frame range on the **Timeline**.
+**copy to range** copies current start and length range to the selected frame range on the **Timeline**.
 
 ## Lights Panel
 
+**Lights Panel** lets you adjust lights. The lights only exist for previewing / editing purposes and are not saved with the edited asset.
+
 ![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-lights.png)
+
+All supported light types have a tab on this panel, letting you adjust their color, intensity, and direction.
 
 ## Preview Panel
 
-![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-preview.png)
+**Preview Panel** contains asset settings that affect sprite lighting and optimization.
+
+These settings are saved with the asset, and affect how model's normals and occlusion values are calculated.
+
+![Preview Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-preview.png)
+
+**Smooth Normals** sets how much weight nearby voxels have when calculating each voxel's normal. Lower values cause the surface to look more boxy. Higher values makes the surface appear smoother.
+
+**Occlusion** value controls overall strength of ambient occlusion. Ambient occlusion reduces the contribution of Ambient and HemisphereLight light types based on surface detail. This information is baked into model based on the surface structure. Higher values increase the visibility of small surface detail.
+
+**Point Size** is the default size of voxels of the model.
+
+**Optimize** switch turns on the carving out of voxels that can't be seen from the outside. If a voxel is surrounded by other voxels entirely, it's considered invisible and is removed during PixelBox asset processing.
+
+**Floor* switch toggles voxel's initial normal direction being "up", instead of "out". With this turned on, a single layer of voxels painted on the "floor" (X/Z plane) will appear correctly facing upwards. With the switch turned off, the voxels' normals will face away from model's center, which may not always look correctly.
 
 ## Menu
 
-![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
+![Menu](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
 
 ## Keyboard Shortcuts
