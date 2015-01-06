@@ -190,7 +190,7 @@ These settings are saved with the asset, and determine how model's normals and o
 
 **Optimize** switch turns on the carving out of voxels that can't be seen from the outside. If a voxel is surrounded by other voxels entirely, it's considered invisible and is removed during PixelBox asset processing.
 
-**Floor* switch toggles voxel's initial normal direction being "up", instead of "out". With this turned on, a single layer of voxels painted on the "floor" (X/Z plane) will appear correctly facing upwards. With the switch turned off, the voxels' normals will face away from model's center, which may not always look correctly.
+**Floor** switch toggles voxel's initial normal direction being "up", instead of "out". With this turned on, a single layer of voxels painted on the "floor" (X/Z plane) will appear correctly facing upwards. With the switch turned off, the voxels' normals will face away from model's center, which may not always look correctly.
 
 ## Menus
 
@@ -218,7 +218,7 @@ Presents an export dialog for **Sprite Editor**. This dialog lets you manually c
 
 Displays **Resize Dialog**, which allows you pad or crop edited asset.
 
-Pre X, Y, Z numbers add or delete space near origin on each axis. Post X, Y, Z numbers add or delete voxels on the outer side of the object.
+**Pre X, Y, Z **numbers add or delete space near origin on each axis. **Post X, Y, Z** numbers add or delete voxels on the outer side of the object.
 
 Positive numbers add space, negative numbers crop space away. Zero makes no change.
 
