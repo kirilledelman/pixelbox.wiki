@@ -17,6 +17,7 @@ Sprite Editor is part painting application, part animator.
 * [Lights Panel](#lights-panel)
 * [Preview Panel](#preview-panel)
 * [Menu](#menu)
+* [Paste Panel](#paste-panel)
 * [Keyboard shortcuts](#keyboard-shortcuts)
 
 ## Installation
@@ -171,7 +172,7 @@ Animation name is used to identify animation to PixelBox's `playAnim`, `loopAnim
 
 **Lights Panel** lets you adjust lights. The lights only exist for previewing / editing purposes and are not saved with the edited asset.
 
-![Animations Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-lights.png)
+![Lights Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-lights.png)
 
 All supported light types have a tab on this panel, letting you adjust their color, intensity, and direction.
 
@@ -196,5 +197,10 @@ These settings are saved with the asset, and affect how model's normals and occl
 ## Menu
 
 ![Menu](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-menus.png)
+
+## Paste Panel
+
+![Paste Panel](https://raw.githubusercontent.com/kirilledelman/pixelbox/master/images/docs-sprite-paste.png)
+
 
 ## Keyboard Shortcuts
