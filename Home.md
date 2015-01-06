@@ -37,30 +37,32 @@ The first step is to initialize PixelBoxRenderer instance `renderer`, which was 
 
 In your page initialization code (inside `$(document).ready(function(){ ... });`, if using jQuery) add
 
-	if( !renderer.init() ){
+	if ( !renderer.init() ) {
+
 		alert("Your browser doesn't support WebGL");
 		return;
+
 	}
 
 Typically, you will want to load one or more PixelBox scenes, PixelBox sprites, images to be used as textures, or other JSON files as part of the initialization process.
 
 PixelBoxAssets class instance `assets`, which is created with the inclusion of its source file, has a method `loadAssets` that does just that, before calling supplied `done` function.
 
-All loaded assets get cached and are accessible via `assets.cache.get(assetName)`, where `assetName` is scene name, or asset name e.g. `get('example1')`. For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `get('images/potato.jpg')`.
+All loaded assets get cached and are accessible via `assets.cache.get( assetName )`, where `assetName` is scene name, or asset name e.g. `get( 'example1' )`. For JSON and textures the URLs supplied to `loadAssets` are used as keys e.g. `get( 'images/potato.jpg' )`.
 
 	assets.loadAssets( { 
-		scenes: [ 'assets/example1.scene' ], // paths to scenes to load  (optional)
-		assets: [], // add paths to .b64 files to load as assets (optional)
-		json: [], // add paths to JSON files to load and parse (optional)
-		textures: [], // add paths to images to load as THREE.Texture (optional)
+		scenes : [ 'assets/example1.scene' ], // paths to scenes to load  (optional)
+		assets : [], // add paths to .b64 files to load as assets (optional)
+		json : [], // add paths to JSON files to load and parse (optional)
+		textures : [], // add paths to images to load as THREE.Texture (optional)
 
 		// when done loading, display scene
 		
-		progress: function( percent ){ /* called after each file loads (optional) */ },
+		progress: function( percent ) { /* called after each file loads (optional) */ },
 	
 		// when done loading, display scene
 		
-		done: function(){
+		done: function() {
 	
 			// instantiate a scene
 			
@@ -76,7 +78,7 @@ All loaded assets get cached and are accessible via `assets.cache.get(assetName)
 			
 		}// end done:function
 	
-	});// end assets.loadAssets
+	} );// end assets.loadAssets
 
 In the above example we have `assets.loadAssets` load *assets/example1.scene* file, then call `done` function supplied as parameter. Inside it, we make an instance of **THREE.PixelBoxScene** class and populate it with the scene definition we just loaded, then tell `renderer` to set this scene as current.
 
@@ -86,7 +88,7 @@ This is fine for starters, but typically you'll want to create your own **THREE.
 
 Here's an example of **ExampleScene** subclassing **THREE.PixelBoxScene** 
 
-	function ExampleScene(){
+	function ExampleScene() {
 	
 	 	// call superclass constructor
 	 	
@@ -94,18 +96,18 @@ Here's an example of **ExampleScene** subclassing **THREE.PixelBoxScene**
 		
 		// populate this scene with the definition
 		
-		this.populateWith( assets.cache.get('example1') );
+		this.populateWith( assets.cache.get( 'example1' ) );
 		
 	}
 	
 	// ExampleScene subclasses THREE.PixelBoxScene
 	
-	ExampleScene.prototype = Object.create(THREE.PixelBoxScene.prototype);
+	ExampleScene.prototype = Object.create( THREE.PixelBoxScene.prototype );
 	ExampleScene.prototype.constructor = ExampleScene;
 
 And then make this change in `done` callback of `assets.loadAssets`
 
-	done: function(){
+	done: function() {
 	
 		// instantiate ExampleScene
 			
@@ -115,7 +117,7 @@ And then make this change in `done` callback of `assets.loadAssets`
 		
 		renderer.setScene( scene );
 			
-	}// end done
+	} // end done
 
 ## More information
 
