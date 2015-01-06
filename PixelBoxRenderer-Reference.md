@@ -14,7 +14,7 @@ There's no public constructor for this class because its global instance is auto
 
 * `scale` - (Number) (optional) scale for canvas tag to generate. Use this value to increase pixellation. Value of 2.0 will cause a 200% downscale of the canvas size. Default is 1.0 (no downscale).
 
-* `stats` - (Boolean) (optional) pass true to display framerate / stats widget on the bottom of the screen.
+* `stats` - (Boolean) (optional) pass true to display framerate / stats widget on the bottom of the screen. Note that `js/lib/stats.min.js` script must be included for stats support.
 
 ## Properties
 
@@ -28,7 +28,7 @@ There's no public constructor for this class because its global instance is auto
 
 ## Methods
 
-`setScene( newScene [, transType [, duration]])` - changes currently displayed scene.
+`setScene( newScene [, transType [, duration ] ] )` - changes currently displayed scene.
 			
 * `newScene` - (THREE.PixelBoxScene) new scene to make current
 			
