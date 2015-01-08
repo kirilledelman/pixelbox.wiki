@@ -30,6 +30,8 @@ Click on any object in view to select it, **Shift + Click** to add to selection,
 
 Click in empty space, or press **Escape** to deselect all objects.
 
+Hold **Shift** and **Drag** to draw selection marquee box. All objects inside marquee box will be added to selection. If you hold **Alt** key after starting to drag, intersecting objects will be deselected. If you hold **Control** key after starting to drag, only objects fully enclosed by the marquee box will be considered for selection.
+
 ### Transform with Mouse
 
 **Drag** a selected object in view to move selection in the plane perpendicular to the view. Hold **Shift** to constrain motion in planes aligned to the X, Y, Z axis.
