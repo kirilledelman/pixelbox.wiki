@@ -6,7 +6,9 @@ PixelBox is my contribution back to three.js community, and I hope others will b
 
 ### Important note
 
-**three.js R:69** library included with this download is modified to work with PixelBox. You can use this modified version as is, or [make this change yourself](Three.js-Modification). 
+**three.js R:70dev** library included with this download is from the development branch. You can can use the version included in this download, or download the latest development build from [https://github.com/mrdoob/three.js/tree/dev/build](https://github.com/mrdoob/three.js/tree/dev/build).
+
+Once a new master version becomes available, this notice will be removed.
 
 ## Structure
 
