@@ -26,8 +26,6 @@ Parameter `tweenObject` is an Object, or an array of Objects with the following 
 
 * `.duration` - (Number) duration of the tween in seconds.
 
-* `.fps` - (Number) (optional) override object's `.tweenFps` property for this tween.
-
 * `.easing` - (Function) (optional) an easing function to use. Some simple easing functions are already available: `Math.easeInOutSine`, `Math.easeInSine`, `Math.easeOutSine`, and `Math.linearTween` (default if not specified). If specifying a custom function, the format is `function (t, b, c, d){...}`, where t = current time, b = start value, c = change in value, d = duration. See http://gizma.com/easing for more examples.
 
 * `.done( tweenObj )` - (Function) (optional) callback to invoke upon tween's completion.
