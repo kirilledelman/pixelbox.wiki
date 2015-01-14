@@ -10,11 +10,11 @@ The following methods provide a simple generic way to tween object properties.
 
 ---
 
-`tween( tweenObject )` - start a tween.
+`tween( tweenObjects )` - start one or more tweens.
 
-* Returns `tweenObject`.
+* Returns the passed argument, `tweenObjects`.
 
-Parameter `tweenObject` is an Object with the following properties.
+Parameter `tweenObject` is an Object, or an array of Objects with the following properties.
 
 * `.target` - (Object) (optional) target of the tween. Defaults to the object being tweened. If you pass an instance of `THREE.Vector3`, or `THREE.Euler`, or `THREE.Color` as `target`, the passed parameter will be tweened as a whole.
 
