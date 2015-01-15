@@ -24,6 +24,17 @@ Constructor takes no arguments.
 
 ## Tweening
 
-LinePath overrides PixelBox's extended Object3D method `.tween()`, to allow for transforming objects along the path. See [Object3D.tween()](Object3D-Additions#tweening) for parameters.
+LinePath overrides PixelBox's extended Object3D method `.tween( tweenObj )`, to allow for transforming objects along the path. See [Object3D.tween()](Object3D-Additions#tweening) for parameters.
+
+LinePath requires `tweenObj`'s `.target` to be the object whose position you wish to move along the path.
+
+LinePath requires that `.target` not be the ancestor of LinePath object (which would cause the LinePath object itself to move, causing a runaway transform).
+
+LinePath ignores `.prop` parameter in `tweenObj`.
+Additionally, the following parameter can be specified:
+
+* `.orientToPath` - (Boolean) (optional) causes the object to continuously `lookAt` a point in the forward direction of its motion. Default is false.
+
+## Examples
 
 
