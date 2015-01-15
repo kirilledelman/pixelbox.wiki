@@ -4,12 +4,6 @@ First, I'd like to extend my thanks to **[mrdoob](https://twitter.com/mrdoob)** 
 
 PixelBox is my contribution back to three.js community, and I hope others will build upon my work. If you make something interesting using PixelBox, please [let me know](mailto:kirill.edelman@gmail.com) - I'd be delighted to hear about it.
 
-### Important note
-
-**three.js R:70dev** library included with this download is from the development branch. You can can use the version included as is, or download the latest development build from [https://github.com/mrdoob/three.js/tree/dev/build](https://github.com/mrdoob/three.js/tree/dev/build).
-
-Once a new master version becomes available, this notice will be removed.
-
 ## Structure
 
 `THREE.PixelBox` is a class that represents a voxel sprite. PixelBox sprites are children of `THREE.PixelBoxScene`, which is managed by `THREE.PixelBoxRenderer`.
