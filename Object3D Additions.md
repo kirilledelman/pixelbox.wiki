@@ -113,3 +113,14 @@ Tween light's intensity:
 
 * `propVal` - (*) (optional) if specified, ancestor's property value must be equal to this parameter.
 
+---
+
+`lookAtObject( other )` - rotate this object to face other object, regardless of hierarchy.
+
+* `other` - (Object3D) target to rotate to.
+
+---
+
+`transplant( newParent )` - reparent this object to `newParent` while maintaining original transform relative to world.
+
+* `newParent` - (Object3D) to parent this object to.  
