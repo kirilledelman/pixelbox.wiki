@@ -30,6 +30,12 @@ Parameter `tweenObject` is an Object, or an array of Objects with the following 
 
 * `.done( tweenObj )` - (Function) (optional) callback to invoke upon tween's completion.
 
+* `.numLoops` - (Integer) (optional) number of times to repeat this tween. Use constant `Infinity` to loop  tween forever. Default is 0.
+
+* `.autoReverse` - (Boolean) (optional) will cause the `.from` and `.to` to be swapped each time looping occurs.
+
+* `.loop( tweenObj )` - (Function) (optional) callback to invoke when looping occurs.
+
 ---
 
 `stopTween( tweenObj [, snapToFinish [, callDone ] ] )` - stop specific tween.
