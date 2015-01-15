@@ -31,9 +31,22 @@ LinePath requires `tweenObj`'s `.target` to be the object whose position you wis
 LinePath requires that `.target` not be the ancestor of LinePath object (which would cause the LinePath object itself to move, causing a runaway transform).
 
 LinePath ignores `.prop` parameter in `tweenObj`.
-Additionally, the following parameter can be specified:
+
+Additionally, the following parameters can be specified:
 
 * `.orientToPath` - (Boolean) (optional) causes the object to continuously `lookAt` a point in the forward direction of its motion. Default is false.
+
+* `.meta( tweenObj, meta )` - (Function) (optional) callback function that will be called when a point with meta data has been traversed.
+
+## Events
+
+To add event listeners to an instance, call
+
+`addEventListener( eventType, eventListenerFunction )`
+
+LinePath - specific events:
+
+* `"path-meta"` - dispatched when a point containing meta data has been traversed. Meta data can be added to points in Scene Editor.
 
 ## Examples
 
